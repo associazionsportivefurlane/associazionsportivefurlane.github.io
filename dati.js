@@ -77,14 +77,18 @@ const EUROPEADA = [
   {f:['Finâl · Flensburg, 6 di Lui','Finale · Flensburg, 6 luglio','Final · Flensburg, 6 July'], b:['Ocitanie','Occitania','Occitania'], r:[2,0], m:'Tonizzo, Costa'}
 ];
 
-/* Amichevoli, dalla piu' recente. Risultato o data mancante: null */
+/* Amichevoli, dalla piu' recente. g = m/f, m = marcatori. Con r:null la partita resta nascosta */
 const PARTIDIS = [
-  {d:'2026-06-13', g:'m', a:'Friûl', b:'Südtirol', r:null, l:['Glemone','Gemona','Glemone']},
-  {d:'2026-06-13', g:'f', a:'Friûl', b:'Südtirol', r:[0,3], l:['Glemone','Gemona','Glemone']},
-  {d:'2026-05-31', g:'m', a:'Friûl', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan']},
-  {d:null, g:'f', a:'Friûl', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
-  {d:null, g:'f', a:'Friûl', b:'Ladines', r:[9,0], l:['Gurize','Gorizia','Gurize']},
-  {d:null, g:'f', a:'Friûl', b:'Triestina', r:[0,2], l:['Martignà','Martignacco','Martignà']}
+  {d:'2026-06-13', g:'m', b:'Südtirol', r:[1,2], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium'], m:'Corradin'},
+  {d:'2026-05-31', g:'m', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan'], m:['Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, own goal, Cucchiaro']},
+  {d:'2025-06-21', g:'m', b:['Ocitanie','Occitania','Occitania'], r:[4,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje'], m:'Del Fabbro, Cucchiaro, Comisso, Trevisan'},
+  {d:'2025-06-13', g:'m', b:['Rapr. F-VJ','Rappr. FVG','FVG regional team'], r:null, l:['Gurize, stadi Bearzot · 45’','Gorizia, stadio Bearzot · 45’','Gurize, Bearzot stadium · 45’']},
+  {d:'2025-06-13', g:'m', b:['Ladins','Ladini','Ladins'], r:null, l:['Gurize, stadi Bearzot · 45’','Gorizia, stadio Bearzot · 45’','Gurize, Bearzot stadium · 45’']},
+  {d:'2025-06-08', g:'m', b:['Serps di Cravuazie','Serbi di Croazia','Serbs of Croatia'], r:[4,1], l:['Flaiban, stadi Remigio Picco','Flaibano, stadio Remigio Picco','Flaiban, Remigio Picco stadium'], m:'Cucchiaro, Nagostinis, Del Fabbro, Del Piero'},
+  {d:'2026-06-13', g:'f', b:'Südtirol', r:[0,3], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium']},
+  {d:'2025-06-21', g:'f', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
+  {d:'2025-06-14', g:'f', b:['Ladinis','Ladine','Ladins'], r:[9,0], l:['Gurize','Gorizia','Gurize']},
+  {d:null, g:'f', b:'Triestina', r:[0,2], l:['Martignà','Martignacco','Martignà']}
 ];
 
 const FOTOS = {
