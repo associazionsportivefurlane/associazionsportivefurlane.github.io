@@ -5,8 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Associazion Sportive Furlane</title>
 <meta name="claude:search" content="Model website for a Friulian sports association, in Friulian, Italian and English. Seven views: home, activities, football selection with squad cards and results, language run with an interactive route map, awards, cup and supporter card. Vivid blue and yellow, huge condensed lettering, real photos, in the manner of a big football club site.">
-<meta name="robots" content="noindex"><!-- BOZZA: togliere questa riga quando il sito e pronto -->
 <meta name="description" content="Associazion Sportive Furlane: Selezion furlane, FURL-RUN, Cope Friûl e Premi Acuile Sportive Furlane.">
+<link rel="canonical" href="https://associazionsportivefurlane.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ASF – Associazion Sportive Furlane">
+<meta property="og:title" content="Adun pal sport. Adun pal Friûl.">
+<meta property="og:description" content="Selezion furlane, FURL-RUN, Cope Friûl e Premi Acuile Sportive Furlane.">
+<meta property="og:url" content="https://associazionsportivefurlane.github.io/">
+<meta property="og:image" content="https://associazionsportivefurlane.github.io/foto/condivision.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a4fd0">
 <link rel="icon" href="logo-blu.svg">
 <link rel="preload" as="image" href="foto/capitani.webp">
@@ -340,7 +347,7 @@ for(const k of['m','f'])$('t-'+k).onclick=()=>{for(const j of['m','f']){$('r-'+j
 $('sf').innerHTML=STAFF.map(f=>`<div><dt>${t(f[0])}</dt><dd class="x">${f[1]}</dd></div>`).join('');
 $('e6').innerHTML=EUROPEADA.map(p=>`<li><strong>${t(p.f)}</strong><div class="x s">${p.r.join('–')}</div><div><div class="x">${t(p.b)}</div>${p.n?`<small>${t(p.n)}</small>`:''}</div><div>${p.m}</div></li>`).join('');
 /* partidis */
-$('pa').innerHTML=PARTIDIS.map(p=>{const w=p.r&&(p.a==='Friûl'?p.r[0]>p.r[1]:p.r[1]>p.r[0]);return`<li class="${w?'w':''}"><div><strong>${dt(p.d)}</strong><br>${t(p.l)} · ${p.g==='f'?s3('feminine','femminile','women'):s3('masculine','maschile','men')}</div><div class="x h">${t(p.a)}</div><div class="x s">${p.r?p.r.join('–'):'–'}</div><div class="x">${t(p.b)}</div></li>`}).join('');
+$('pa').innerHTML=PARTIDIS.filter(p=>p.r).map(p=>{const w=p.r&&(p.a==='Friûl'?p.r[0]>p.r[1]:p.r[1]>p.r[0]);return`<li class="${w?'w':''}"><div><strong>${dt(p.d)}</strong><br>${t(p.l)} · ${p.g==='f'?s3('feminine','femminile','women'):s3('masculine','maschile','men')}</div><div class="x h">${t(p.a)}</div><div class="x s">${p.r?p.r.join('–'):'–'}</div><div class="x">${t(p.b)}</div></li>`}).join('');
 /* premis */
 $('al').innerHTML=PREMIS.map(e=>`<div class="ed"><div><div class="x">${e.n}ᵉ</div><p style="margin:14px 0 0"><strong>${dt(e.d)}</strong></p></div><ul>${e.v.map(v=>`<li><div class="x">${v[0]}</div>${s3(v[1],v[2],v[3])}</li>`).join('')}</ul></div>`).join('').replace(/ᵉ/g,'');
 /* galarie */

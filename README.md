@@ -15,5 +15,6 @@ Sito statico: nessun programma da installare, basta GitHub Pages.
 2. In `dati.js` aggiungere il percorso alla sua riga:
    `[4,'Simone','Lizzi','foto/zuiadors/lizzi-simone.webp']`
 
-## Prima di andare online
-Togliere da `index.html` la riga `<meta name="robots" content="noindex">`, che tiene la bozza fuori da Google.
+## Pubblicazione
+Il sito esce da solo su https://associazionsportivefurlane.github.io/ a ogni modifica del ramo `main`.
+Le partite senza risultato in `dati.js` (`r:null`) non vengono mostrate.
