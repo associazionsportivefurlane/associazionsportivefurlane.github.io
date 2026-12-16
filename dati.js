@@ -2,32 +2,63 @@
    ASF · DATI DEL SITO
    Per aggiornare il sito di solito basta questo file.
 
-   GIOCATORI  -> ROSE.m / ROSE.f : [numero, "Nome", "Cognome", "foto/zuiadors/cognome.webp"]
-                 La foto e' facoltativa: senza foto la figurina mostra il numero.
-   PARTITE    -> PARTIDIS, dalla piu' recente. Risultato mancante: null
-   GALLERIE   -> FOTOS : [file, didascalia friulano, italiano, inglese]
-   PREMI      -> PREMIS
+   APPUNTAMENTI -> APONTAMENTS
+   GIOCATORI    -> ROSE.m / ROSE.f : [numero, 'Nome', 'Cognome', 'foto/zuiadors/cognome-nome.webp']
+                   La foto e' facoltativa: senza foto la figurina mostra solo numero e nome.
+   STAFF        -> STAFF
+   PARTITE      -> EUROPEADA (2024) e PARTIDIS (amichevoli)
+   GALLERIE     -> FOTOS : [file, didascalia friulano, italiano, inglese]
+   PREMI        -> PREMIS
    ============================================================ */
 
-const FURL_RUN = '2027-04-11';
+/* Prossimi appuntamenti: la home mostra da sola il primo non ancora passato.
+   data, pagina, [titolo], [descrizione], [testo del bottone] - sempre friulano, italiano, inglese */
+const APONTAMENTS = [
+  {d:'2027-02-01', p:'premis',
+   t:['dîs ai Premi Acuile','giorni ai Premi Acuile','days to the Premi Acuile'],
+   s:['Lunis 1 di Fevrâr 2027, aes 18:00, te sede di CrediFriuli a Udin','Lunedì 1 febbraio 2027, ore 18:00, nella sede di CrediFriuli a Udine','Monday 1 February 2027, 6 pm, at the CrediFriuli headquarters in Udin'],
+   b:['Viôt il premi','Vai al premio','About the awards']},
+  {d:'2027-04-11', p:'furl-run',
+   t:['dîs ae FURL-RUN','giorni alla FURL-RUN','days to FURL-RUN'],
+   s:['Domenie ai 11 di Avrîl 2027, di Glemone a Aquilee','Domenica 11 aprile 2027, da Gemona ad Aquileia','Sunday 11 April 2027, from Glemone to Aquilee'],
+   b:['Cor cun nô','Corri con noi','Run with us']}
+];
 
 const ROSE = {
   m: [
-    [1,'Francesco','Costa'],[2,'Omar','Clarini D’Angelo'],[3,'Mattia','Specogna'],[4,'Alessandro','Rigo'],
-    [5,'Manuel','Lizzi'],[6,'Simone','Lizzi'],[7,'Antonio','Cucchiaro'],[8,'Luca','Vettoretto'],
-    [9,'Enrico','Ruffo'],[10,'Matteo','Almberger'],[11,'Mattia','Solari'],[12,'Davide','Fiorenzo'],
-    [13,'Andrea','Osso-Armellino'],[14,'Luca','Lascala'],[15,'Carlo','Alessio'],[16,'Nicola','Tonizzo'],
-    [17,'Davide','Tosolini'],[18,'Luca','Trevisan'],[19,'Mattia','Alessio'],[20,'Mattia','Durat'],
-    [24,'Morris','Nagostinis'],[24,'Gabriele','Violino'],[25,'Alessandro','Galasso'],[26,'Leonardo','Campana']
+    [1,'Manuel','Lizzi'],[2,'Luca','Trevisan'],[3,'Matteo','Almberger'],[4,'Simone','Lizzi'],[5,'Davide','Tosolini'],
+    [6,'Luca','Vettoretto'],[7,'Antonio','Cucchiaro'],[8,'Andrea','Osso Armellino'],
+    [9,'Francesco','Costa','foto/zuiadors/costa-francesco.webp'],[10,'Luca','Lascala'],[11,'Morris','Nagostinis'],
+    [12,'Carlo','Alessio'],[13,'Leonardo','Campana'],[14,'Federico','Nadalini','foto/zuiadors/nadalini-federico.webp'],
+    [15,'Mattia','Solari'],[16,'Mattia','Durat'],[17,'Omar','Clarini D’Angelo'],[18,'Mattia','Specogna'],
+    [19,'Nicola','Tonizzo'],[20,'Enrico','Ruffo']
   ],
   f: []
 };
 
+const STAFF = [
+  [['Mister','Mister','Head coach'],'Mauro Lizzi'],
+  [['Vice alenadôr','Vice allenatore','Assistant coach'],'Devid Trangoni'],
+  [['Fisioterapist','Fisioterapista','Physiotherapist'],'Alessandro Galasso'],
+  [['Dirigjents','Dirigenti','Team managers'],'Gabriele Violino, Rizzardo Piani, Simone Specogna'],
+  [['President','Presidente','President'],'Daniele Puntel']
+];
+
+/* Europeada 2024, in ordine di gioco: f = fase, b = avversario, n = chi sono, m = marcatori */
+const EUROPEADA = [
+  {f:['Gjirons','Gironi','Group stage'], b:'Zile', n:['Slovens in Italie','Sloveni in Italia','Slovenes in Italy'], r:[4,2], m:'Tonizzo, Osso Armellino, Costa, Ruffo (r.)'},
+  {f:['Gjirons','Gironi','Group stage'], b:['Ongjarês di Rumanie','Ungheresi di Romania','Hungarians of Romania'], r:[4,1], m:'Ruffo, Costa, Specogna, Costa'},
+  {f:['Gjirons','Gironi','Group stage'], b:['Todescs di Ongjarie','Tedeschi d’Ungheria','Germans of Hungary'], r:[8,3], m:'Costa, S. Lizzi, Costa, Costa, Tosolini, Costa, Solari, Campana'},
+  {f:['Cuarts di finâl','Quarti di finale','Quarter-final'], b:'Oberschlesien', n:['Todescs di Polonie','Tedeschi di Polonia','Germans of Poland'], r:[2,1], m:'Clarini, Nagostinis'},
+  {f:['Semifinâl','Semifinale','Semi-final'], b:'Sydslesvig', n:['Danês di Gjermanie','Danesi di Germania','Danes of Germany'], r:[3,0], m:'Lascala, Campana, Ruffo'},
+  {f:['Finâl · Flensburg, 6 di Lui','Finale · Flensburg, 6 luglio','Final · Flensburg, 6 July'], b:['Ocitanie','Occitania','Occitania'], r:[2,0], m:'Tonizzo, Costa'}
+];
+
+/* Amichevoli, dalla piu' recente. Risultato mancante: null */
 const PARTIDIS = [
   {d:'2026-06-13', g:'m', a:'Friûl', b:'Südtirol', r:null, l:['Glemone','Gemona','Glemone']},
   {d:'2026-06-13', g:'f', a:'Friûl', b:'Südtirol', r:null, l:['Glemone','Gemona','Glemone']},
-  {d:'2026-05-31', g:'m', a:'Friûl', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan']},
-  {d:'2024-07-06', g:'m', a:['Ocitanie','Occitania','Occitania'], b:'Friûl', r:[0,2], l:['Flensburg · finâl Europeada','Flensburg · finale Europeada','Flensburg · Europeada final']}
+  {d:'2026-05-31', g:'m', a:'Friûl', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan']}
 ];
 
 const FOTOS = {
