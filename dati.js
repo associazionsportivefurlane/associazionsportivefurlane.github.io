@@ -67,7 +67,7 @@ const PARTIDIS = [
   {d:'2026-06-13', g:'f', a:'Friûl', b:'Südtirol', r:[0,3], l:['Glemone','Gemona','Glemone']},
   {d:'2026-05-31', g:'m', a:'Friûl', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan']},
   {d:null, g:'f', a:'Friûl', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
-  {d:null, g:'f', a:'Friûl', b:'Ladines', r:[8,0], l:['Gurize','Gorizia','Gurize']},
+  {d:null, g:'f', a:'Friûl', b:'Ladines', r:[9,0], l:['Gurize','Gorizia','Gurize']},
   {d:null, g:'f', a:'Friûl', b:'Triestina', r:[0,2], l:['Martignà','Martignacco','Martignà']}
 ];
 
