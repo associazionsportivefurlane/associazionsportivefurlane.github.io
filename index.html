@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fur" data-l="fur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Associazion Sportive Furlane</title>
+<meta name="claude:search" content="Model website for a Friulian sports association, in Friulian, Italian and English. Seven views: home, activities, football selection with squad cards and results, language run with an interactive route map, awards, cup and supporter card. Vivid blue and yellow, huge condensed lettering, real photos, in the manner of a big football club site.">
+<meta name="robots" content="noindex"><!-- BOZZA: togliere questa riga quando il sito e pronto -->
+<meta name="description" content="Associazion Sportive Furlane: Selezion furlane, FURL-RUN, Cope Friûl e Premi Acuile Sportive Furlane.">
+<meta name="theme-color" content="#0a4fd0">
+<link rel="icon" href="logo-blu.svg">
+<link rel="preload" as="image" href="foto/capitani.webp">
+<style>
+@font-face{font-family:SofiaX;font-weight:900;font-display:swap;src:url(font/sofia-sans-extra-condensed-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:SofiaX;font-weight:900;font-display:swap;src:url(font/sofia-sans-extra-condensed-latin-ext-900-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Sofia;font-weight:400;font-display:swap;src:url(font/sofia-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Sofia;font-weight:700;font-display:swap;src:url(font/sofia-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Sofia;font-weight:400;font-display:swap;src:url(font/sofia-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Sofia;font-weight:700;font-display:swap;src:url(font/sofia-sans-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
+:root{--h:78px;color-scheme:only light;--blu:#0a4fd0;--blu2:#1b66f2;--not:#071d49;--zal:#ffd000;--bl:#fff;--ink:#0b1c40;--cel:#e6eeff;--g:max(4.5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--h) + 12px)}
+body{margin:0;background:var(--bl);color:var(--ink);font:18px/1.5 Sofia,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+[data-l=fur] :is([lang=it],[lang=en]),[data-l=it] :is([lang=fur],[lang=en]),[data-l=en] :is([lang=fur],[lang=it]),[hidden]{display:none!important}
+img,svg{display:block;max-width:100%}img{height:auto}a{color:inherit}p{margin:0 0 1em;max-width:60ch}
+h1,h2,h3,.x{font-family:SofiaX,"Arial Narrow",Impact,sans-serif;font-weight:900;text-transform:uppercase;line-height:.86;margin:0;letter-spacing:-.005em}
+h1{font-size:clamp(84px,17vw,270px)}h2{font-size:clamp(58px,8.4vw,132px);line-height:.93}h3{font-size:clamp(34px,3.6vw,56px);line-height:.92}
+.b{padding:clamp(56px,8vw,120px) var(--g)}.in{max-width:1500px;margin:auto}
+.blu{background:var(--blu);color:#fff}.not{background:var(--not);color:#fff}.zal{background:var(--zal);color:var(--not)}
+.blu h1,.blu h2,.not h1,.not h2{color:var(--zal)}
+.lead{font-size:clamp(20px,1.7vw,26px);line-height:1.4}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:4px 28px;font:700 18px/1.3 Sofia,sans-serif;text-decoration:none;background:var(--zal);color:var(--not);border:0;border-radius:99px;cursor:pointer;transition:background .2s,color .2s}
+.bt:hover{background:#fff}.zal .bt{background:var(--blu);color:#fff}.zal .bt:hover{background:var(--not)}
+.bt.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.bt.o:hover{background:#fff;color:var(--not)}
+.bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+:focus-visible{outline:3px solid var(--zal);outline-offset:3px}.zal :focus-visible,main>section>.wh :focus-visible{outline-color:var(--blu)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,90px);align-items:center}
+.cr{font-size:14px;opacity:.75;margin:8px 0 0}
+main>section{animation:ent .45s both}@keyframes ent{from{opacity:0}}
+@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* testade */
+header{position:sticky;top:0;z-index:20;background:var(--blu);color:#fff}
+header .r{display:flex;align-items:center;gap:8px 26px;padding:10px var(--g);min-height:78px}
+.br{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;font-size:44px;color:var(--zal)}.br img{height:60px;width:auto}
+nav{display:flex;gap:4px 24px}nav a{text-decoration:none;font-weight:700;font-size:17px;padding:12px 0;position:relative;white-space:nowrap}
+nav a::after{content:"";position:absolute;left:0;right:100%;bottom:6px;height:4px;background:var(--zal);transition:right .25s}nav a:hover::after,nav a[aria-current]::after{right:0}
+nav a.su{background:var(--zal);color:var(--not);padding:12px 20px;border-radius:99px}nav a.su::after{display:none}
+.ln{display:flex;gap:2px}.ln button{background:none;border:0;color:#fff;font:700 15px Sofia,sans-serif;min-width:40px;min-height:44px;cursor:pointer;opacity:.75}.ln button[aria-pressed=true]{opacity:1;color:var(--zal)}
+@media(max-width:1340px){:root{--h:126px}header .r{flex-wrap:wrap;padding-bottom:0;min-height:0;gap:0 26px}.br img{height:54px}header nav{order:3;flex:0 0 calc(100% + 2*var(--g));margin:0 calc(-1*var(--g));padding:0 var(--g);overflow-x:auto;scrollbar-width:none;gap:4px 26px;border-top:1px solid #ffffff40}header nav::-webkit-scrollbar{display:none}header nav a{flex:none}nav a.su{background:none;color:var(--zal);padding:12px 0;border-radius:0}nav a.su::after{display:block}}
+</style>
+</head>
+<body>
+<header><div class="r">
+<a class="br x" href="#home" aria-label="ASF, Home"><img src="logo-zal.svg" alt="" width="53" height="60">ASF</a>
+<nav id="nv" aria-label="Menu">
+<a href="#home">Home</a>
+<a href="#ativitats"><span lang="fur">Ativitâts</span><span lang="it">Attività</span><span lang="en">What we do</span></a>
+<a href="#selezion"><span lang="fur">Selezion furlane</span><span lang="it">Selezione friulana</span><span lang="en">Friûl team</span></a>
+<a href="#furl-run">FURL-RUN</a>
+<a href="#premis">Premi Acuile</a>
+<a href="#cope">Cope Friûl</a>
+<a class="su" href="#sosten"><span lang="fur">Sosten la ASF</span><span lang="it">Sostieni l'ASF</span><span lang="en">Support ASF</span></a>
+</nav>
+<div class="ln" role="group" aria-label="Lenghe"><button id="l-fur">FUR</button><button id="l-it">ITA</button><button id="l-en">ENG</button></div>
+
+</div></header>
+<main>
+
+<!-- ================= HOME ================= -->
+<section data-v="home">
+<style>
+.he{position:relative;overflow:hidden;height:clamp(560px,calc(100svh - var(--h)),920px);isolation:isolate}
+.he .di{position:absolute;z-index:-2;right:-4vw;top:50%;width:min(66vw,118svh,1080px);aspect-ratio:1;border-radius:50%;background:var(--not);transform:translateY(-46%)}
+.he .di img{position:absolute;width:88%;left:6%;bottom:6%;}
+.he .ru{position:absolute;z-index:-1;right:max(5vw,calc(50vw - 720px));bottom:-7%;height:104%;width:auto;max-width:none;transition:opacity .7s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.he .ru.k{bottom:auto;top:3%;height:132%;right:max(8vw,calc(50vw - 660px))}
+.he[data-f="0"] .ru:not(.k),.he[data-f="1"] .ru.k{opacity:0;transform:translate(50px,40px)}
+.he .tx{padding:clamp(20px,4svh,48px) var(--g);height:100%;display:flex;flex-direction:column;justify-content:center;max-width:1640px;margin:auto}
+.he h1{font-size:min(15vw,19.4svh,200px);line-height:.83}.he h1 span{display:block;white-space:nowrap}.he h1 b{display:block;font-weight:900;color:#fff;white-space:nowrap}
+.he p{margin:22px 0 0;max-width:33ch}
+@media(min-width:641px) and (max-width:1000px){.he{height:min(92vw,calc(100svh - var(--h)),920px);min-height:600px}.he h1{font-size:min(14.5vw,19.4svh)}.he p{max-width:22ch}.he .ru.k{height:114%;right:-3vw}}
+@media(max-width:640px){.he{height:auto;min-height:0;padding-bottom:112vw}.he .tx{justify-content:flex-start;padding-top:26px}.he h1{font-size:25.5vw}.he .di{width:125vw;right:-34vw;top:auto;bottom:-26vw;transform:none}.he .ru{height:118vw;right:2vw;bottom:-12vw}.he .ru.k{top:auto;height:150vw;right:9vw;bottom:-40vw}.he p{font-size:19px}}
+.cd{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px clamp(20px,4vw,64px);align-items:center;padding:20px var(--g)}.in.cd{max-width:1640px}
+.cd .n{font-size:clamp(88px,10vw,160px);line-height:.8;color:var(--blu)}.cd strong{display:block;font-size:clamp(34px,4vw,64px)}
+@media(max-width:820px){.cd{grid-template-columns:auto minmax(0,1fr)}.cd .bt{grid-column:1/-1}}
+</style>
+<div class="blu he" id="he" data-f="0">
+<div class="di"><img src="logo-blu.svg" alt=""></div>
+<img class="ru k" src="foto/capitani.webp" width="701" height="1650" alt="Il capitani de Selezion al alce il trofeu de Europeada 2024">
+<img class="ru" src="foto/tedofore.webp" width="1013" height="1887" alt="Une tedofore e alce il testimoni de FURL-RUN, cu la acuile e la bandiere dal Friûl">
+<div class="tx"><h1><span>Adun</span> <span>pal sport.</span> <b>Adun</b> <b>pal Friûl.</b></h1>
+<p class="lead"><span lang="fur">O sin la ASF, la Associazion Sportive Furlane: o zuìn, o corìn e o premìn par furlan.</span><span lang="it">Siamo l'ASF, l'Associazion Sportive Furlane: giochiamo, corriamo e premiamo in friulano.</span><span lang="en">We are ASF, the Friulian sports association: we play, run and celebrate sport in Friulian.</span></p>
+<div class="bts"><a class="bt" href="#selezion" data-h="0"><span lang="fur">La Selezion</span><span lang="it">La Selezione</span><span lang="en">The team</span></a><a class="bt o" href="#furl-run" data-h="1">La FURL-RUN</a></div></div>
+</div>
+<div class="zal"><div class="in cd"><div class="x n" id="dis">–</div><div><strong class="x"><span lang="fur">dîs ae FURL-RUN</span><span lang="it">giorni alla FURL-RUN</span><span lang="en">days to FURL-RUN</span></strong><span lang="fur">Domenie ai 11 di Avrîl 2027, di Glemone a Aquilee</span><span lang="it">Domenica 11 aprile 2027, da Gemona ad Aquileia</span><span lang="en">Sunday 11 April 2027, from Glemone to Aquilee</span></div><a class="bt" href="#furl-run"><span lang="fur">Cor cun nô</span><span lang="it">Corri con noi</span><span lang="en">Run with us</span></a></div></div>
+
+<style>
+.be{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;padding:14px}
+.ti{position:relative;overflow:hidden;color:#fff;text-decoration:none;min-height:clamp(380px,46vw,720px);display:flex;flex-direction:column;justify-content:flex-end;background:var(--not)}
+.ti img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.ti:hover img{transform:scale(1.04)}
+.ti div{position:relative;padding:120px clamp(18px,2.4vw,40px) clamp(18px,2.2vw,34px);background:linear-gradient(transparent,#071d49e6 62%)}
+.ti h2{font-size:clamp(52px,6.4vw,112px);color:var(--zal)}.ti p{margin:10px 0 0;font-size:19px}
+.a1{grid-column:span 8}.a2{grid-column:span 4}.a3{grid-column:span 5}.a4{grid-column:span 7}.a2 h2,.a3 h2{font-size:clamp(52px,5.4vw,96px)}
+.a1 img{object-position:50% 22%}.a2 img{object-position:50% 20%}.a3 img{object-position:40% 30%}
+.a4 img{object-fit:contain;object-position:100% 50%;inset:0 0 0 auto;width:74%;-webkit-mask:linear-gradient(90deg,transparent 12%,#000 34%);mask:linear-gradient(90deg,transparent 12%,#000 34%)}.a4{background:#0a0603}.a4 div{background:linear-gradient(transparent,#0a0603cc)}
+@media(max-width:820px){.be{padding:8px;gap:8px}.ti{grid-column:1/-1;min-height:112vw}.a1{min-height:92vw}.a4 img{width:100%;height:78%;object-position:50% 0}}
+</style>
+<div class="be">
+<a class="ti a1" href="#selezion"><img src="foto/scuele-furlane.jpg" alt="La Selezion feminine cul strisson Scuele furlane un nestri dirit" loading="lazy"><div><h2><span lang="fur">Selezion furlane</span><span lang="it">Selezione friulana</span><span lang="en">The Friûl team</span></h2><p><span lang="fur">Feminine e masculine, une sole acuile.</span><span lang="it">Femminile e maschile, una sola aquila.</span><span lang="en">Women and men, one eagle.</span></p></div></a>
+<a class="ti a2" href="#cope"><img src="foto/cope.jpg" alt="La Cope Friûl sul so pedestal in cjamp" loading="lazy"><div><h2>Cope Friûl</h2><p><span lang="fur">Il balon dai paîs, par furlan.</span><span lang="it">Il calcio dei paesi, in friulano.</span><span lang="en">Village football, in Friulian.</span></p></div></a>
+<a class="ti a3" href="#furl-run"><img src="foto/corse-1.jpg" alt="Coridôrs de FURL-RUN cul testimoni" loading="lazy"><div><h2>FURL-RUN</h2><p><span lang="fur">La corse pal furlan.</span><span lang="it">La corsa per il friulano.</span><span lang="en">The run for the Friulian language.</span></p></div></a>
+<a class="ti a4" href="#premis"><img src="foto/premi.jpg" alt="Il premi di veri Acuile Sportive Furlane" loading="lazy"><div><h2>Premi Acuile</h2><p><span lang="fur">La gnot dal sport furlan. Cuarte edizion, Zenâr 2027.</span><span lang="it">La notte dello sport friulano. Quarta edizione, gennaio 2027.</span><span lang="en">The night of Friulian sport. Fourth edition, January 2027.</span></p></div></a>
+</div>
+
+<style>
+.ca{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch}
+.ca .t{padding:clamp(48px,7vw,110px) var(--g)}.ca>img{width:100%;height:100%;min-height:420px;object-fit:cover}
+@media(max-width:980px){.ca{grid-template-columns:minmax(0,1fr)}}
+.fu{display:block;width:100%}
+.cm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px clamp(30px,6vw,110px);align-items:center;padding:clamp(40px,5vw,80px) var(--g)}
+.sc{display:flex;gap:clamp(10px,1.6vw,26px);align-items:center}.sc .x{font-size:clamp(30px,3.9vw,66px);line-height:.9}.sc .p{font-size:clamp(84px,13vw,220px);color:var(--blu);line-height:.8;white-space:nowrap}
+@media(max-width:980px){.cm{grid-template-columns:minmax(0,1fr)}}
+</style>
+<img class="fu" src="foto/campions-2024.jpg" width="2200" height="1466" alt="La Selezion furlane e fâs fieste cul strisson Winner Europeada 2024" loading="lazy">
+<div class="zal"><div class="cm in" style="max-width:1640px"><div><h2 style="color:var(--not)"><span lang="fur">Campions de Europeada</span><span lang="it">Campioni d'Europeada</span><span lang="en">Europeada champions</span></h2>
+<p class="lead" style="margin:22px 0 0"><span lang="fur">Flensburg, 6 di Lui 2024. Il Friûl al vinç al prin colp il torneu di balon des minorancis de Europe.</span><span lang="it">Flensburg, 6 luglio 2024. Il Friuli vince al primo tentativo il torneo di calcio delle minoranze d'Europa.</span><span lang="en">Flensburg, 6 July 2024. Friûl win the football tournament of Europe's minorities at the first attempt.</span></p></div>
+<div class="sc"><span class="x"><span lang="fur">Ocitanie</span><span lang="it">Occitania</span><span lang="en">Occitania</span></span><span class="x p">0–2</span><span class="x">Friûl</span></div></div></div>
+
+<style>
+.eu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}.eu .y{font-size:clamp(150px,27vw,430px);line-height:.74;color:var(--blu);margin-left:-.03em}
+.eu img{width:100%}@media(max-width:820px){.eu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="b wh"><div class="in eu"><div><h2 style="color:var(--not)">Europeada</h2><div class="x y">2028</div></div><div>
+<p class="lead"><span lang="fur">Cheste volte o zuìn in cjase. La Europeada e rive in Friûl-Vignesie Julie, e la ASF e je tal comitât che le organize.</span><span lang="it">Stavolta si gioca in casa. L'Europeada arriva in Friuli-Venezia Giulia e l'ASF è nel comitato che la organizza.</span><span lang="en">This time we play at home. The Europeada is coming to Friûl-Vignesie Julie, and ASF is on the organising committee.</span></p>
+<div class="bts zal" style="background:none"><a class="bt" href="https://europeada.eu/en/"><span lang="fur">Il sît de Europeada</span><span lang="it">Il sito dell'Europeada</span><span lang="en">Europeada website</span></a></div></div></div></div>
+<img class="fu" src="foto/tifos.jpg" width="2200" height="1466" alt="La Selezion e i tifôs cu lis bandieris dal Friûl, a Manzan" loading="lazy">
+</section>
+
+<!-- ================= ATIVITATS ================= -->
+<section data-v="ativitats" hidden>
+<style>
+.li{list-style:none;margin:clamp(30px,5vw,70px) 0 0;padding:0}.li li{border-top:3px solid var(--not)}.li li:last-child{border-bottom:3px solid var(--not)}
+.li li>*{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:6px 40px;align-items:center;padding:20px 0;text-decoration:none;transition:padding .25s,background .25s}
+.li a:hover{background:var(--blu);color:#fff;padding-left:24px;padding-right:24px}.li .x{font-size:clamp(48px,7vw,112px)}.li p{margin:0}
+@media(max-width:820px){.li li>*{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="zal b"><div class="in"><h1 style="color:var(--blu)"><span lang="fur">Ativitâts</span><span lang="it">Attività</span><span lang="en">What we do</span></h1>
+<ul class="li">
+<li><a href="#selezion"><span class="x"><span lang="fur">Selezion furlane</span><span lang="it">Selezione friulana</span><span lang="en">Friûl team</span></span><p><span lang="fur">Lis nazionâls di balon dal Friûl, feminine e masculine.</span><span lang="it">Le nazionali di calcio del Friuli, femminile e maschile.</span><span lang="en">The women's and men's football teams of Friûl.</span></p></a></li>
+<li><a href="#furl-run"><span class="x">FURL-RUN</span><p><span lang="fur">120 chilometris pe lenghe, cuntun testimoni che al passe di man in man.</span><span lang="it">120 chilometri per la lingua, con un testimone che passa di mano in mano.</span><span lang="en">120 kilometres for the language, with a baton passed from hand to hand.</span></p></a></li>
+<li><a href="#cope"><span class="x">Cope Friûl</span><p><span lang="fur">Il torneu pes scuadris di Tierce categorie dai Comuns furlans.</span><span lang="it">Il torneo per le squadre di Terza categoria dei Comuni friulani.</span><span lang="en">The tournament for the grassroots clubs of Friulian towns.</span></p></a></li>
+<li><a href="#premis"><span class="x">Premi Acuile</span><p><span lang="fur">Ogni an, il ricognossiment a cui che al puarte ator il non dal Friûl.</span><span lang="it">Ogni anno, il riconoscimento a chi porta in giro il nome del Friuli.</span><span lang="en">A yearly award for those who carry the name of Friûl.</span></p></a></li>
+<li><div><span class="x">Difinditi par Furlan</span><p><span lang="fur">Cors di autodifese a gratis, dut par furlan. La seconde edizion e je in cors ai Riçs, a Udin.</span><span lang="it">Corso gratuito di autodifesa, tutto in friulano. La seconda edizione è in corso ai Rizzi, a Udine.</span><span lang="en">A free self-defence course, entirely in Friulian. The second edition is under way at Riçs, in Udin.</span></p></div></li>
+<li><div><span class="x"><span lang="fur">Tal mont</span><span lang="it">Nel mondo</span><span lang="en">Abroad</span></span><p><span lang="fur">Partidis e amiciziis cun altris popui. Tal 2026 o sin stâts osservadôrs ae assemblee di ELEN, a Belfast.</span><span lang="it">Partite e amicizie con altri popoli. Nel 2026 siamo stati osservatori all'assemblea di ELEN, a Belfast.</span><span lang="en">Matches and friendships with other peoples. In 2026 we were observers at the ELEN assembly in Belfast.</span></p></div></li>
+</ul></div></div>
+<style>.du2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,80px);align-items:end}@media(max-width:820px){.du2{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="blu b"><div class="in du2"><h2><span lang="fur">Cui che o sin</span><span lang="it">Chi siamo</span><span lang="en">Who we are</span></h2><div class="lead"><p><span lang="fur">La ASF e je une associazion sportive diletantistiche iscrite tal regjistri dal CONI, puartade indevant dai volontaris.</span><span lang="it">L'ASF è un'associazione sportiva dilettantistica iscritta al registro CONI, portata avanti da volontari.</span><span lang="en">ASF is an amateur sports association on the CONI register, run entirely by volunteers.</span></p><p style="margin:0"><span lang="fur">De ASF e je nassude ancje la</span><span lang="it">Dall'ASF è nata anche la</span><span lang="en">ASF also gave birth to the</span> <a href="https://retfurlane.eu/">Rêt Furlane</a>, <span lang="fur">la rêt des associazions furlanis.</span><span lang="it">la rete delle associazioni friulane.</span><span lang="en">the network of Friulian associations.</span></p></div></div></div>
+</section>
+
+<!-- ================= SELEZION ================= -->
+<section data-v="selezion" hidden>
+<style>
+.sh{padding:clamp(34px,4vw,60px) var(--g) 0}.sh h1{margin-bottom:-.1em}
+.sh figure{margin:0 calc(-1*var(--g))}.sh figure img{width:100%}
+.tb{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 clamp(24px,3vw,44px)}
+.tb button{font:900 clamp(38px,5.4vw,84px)/.9 SofiaX,sans-serif;text-transform:uppercase;border:0;background:none;color:#fff;opacity:.45;padding:0 18px 0 0;min-height:48px;cursor:pointer}.tb button[aria-pressed=true]{opacity:1;color:var(--zal)}
+.ro{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px;list-style:none;margin:0;padding:0}
+@media(max-width:560px){.ro{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+.zu{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--not);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
+.zu::before{content:"";position:absolute;inset:0;background:url(logo-blu.svg) 50% 34%/128% no-repeat;opacity:.55;transition:transform .5s}.zu:hover::before{transform:scale(1.07)}
+.zu .x{position:relative}.zu .nu{position:absolute;left:14px;top:12px;font-size:clamp(92px,9vw,136px);line-height:.78;color:var(--zal)}
+.zu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}.zu span{position:relative;font-size:17px}.zu .co{font-size:clamp(28px,2.5vw,38px);line-height:.9;overflow-wrap:anywhere}
+.pa{list-style:none;margin:clamp(24px,4vw,56px) 0 0;padding:0}
+.pa li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto minmax(0,1fr);gap:4px clamp(12px,2vw,34px);align-items:center;border-top:3px solid var(--blu);padding:20px 0}
+.pa .x{font-size:clamp(27px,5vw,80px)}.pa .h{text-align:right}.pa .s{background:var(--blu);color:#fff;padding:.12em .28em .06em;min-width:2.1em;text-align:center;white-space:nowrap}.pa li.w .s{background:var(--zal);color:var(--not)}
+@media(max-width:820px){.pa li{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.pa li>div:first-child{grid-column:1/-1}}
+</style>
+<style>
+.s0{position:relative;overflow:hidden;height:clamp(560px,50vw,960px)}.s0 h1{padding:clamp(34px,4.4vw,80px) var(--g) 0;font-size:min(22vw,430px);max-width:min(70vw,1400px);color:var(--blu)}
+.s0 img{position:absolute;right:max(7vw,calc(50vw - 820px));top:4%;height:116%;width:auto;max-width:none}
+@media(max-width:820px){.s0{height:auto;padding-bottom:118vw}.s0 h1{font-size:26.5vw;max-width:none}.s0 img{height:142vw;top:auto;bottom:-30vw;right:14vw}}
+.cp{padding:14px var(--g);margin:0;max-width:none;font-weight:700}
+</style>
+<div class="zal s0"><h1><span lang="fur">Selezion furlane</span><span lang="it">Selezione friulana</span><span lang="en">The Friûl team</span></h1><img src="foto/zuiador.webp" width="686" height="1700" alt="Un zuiadôr de Selezion cul balon, Europeada 2024"></div>
+<div class="not"><img class="fu" src="foto/finale-2024.jpg" width="2000" height="1333" alt="I undis titolârs de finâl de Europeada 2024"><p class="cp"><span lang="fur">Flensburg, 6 di Lui 2024: ancjemò 0–0.</span><span lang="it">Flensburg, 6 luglio 2024: ancora 0-0.</span><span lang="en">Flensburg, 6 July 2024: still 0–0.</span></p></div>
+<div class="blu b"><div class="in">
+<div class="tb" role="group" aria-label="Selezion"><button id="t-m" aria-pressed="true"><span lang="fur">Masculine</span><span lang="it">Maschile</span><span lang="en">Men</span></button><button id="t-f" aria-pressed="false"><span lang="fur">Feminine</span><span lang="it">Femminile</span><span lang="en">Women</span></button></div>
+<div id="r-m"><p class="lead"><span lang="fur">I campions de Europeada 2024.</span><span lang="it">I campioni dell'Europeada 2024.</span><span lang="en">The Europeada 2024 champions.</span></p><ul class="ro" id="ro-m"></ul></div>
+<div id="r-f" hidden><div class="cf fe" style="padding:0"><img src="foto/selezion-feminine.jpg" width="1366" height="911" alt="La Selezion feminine furlane cu la bandiere dal Friûl" loading="lazy"><img src="foto/feminine-blancje.jpg" width="1080" height="870" alt="La Selezion feminine cu la maie blancje" loading="lazy"></div><p class="lead" id="nf" style="margin-top:22px"><span lang="fur">La rose complete, cun fotos e numars, e sarà publicade chi.</span><span lang="it">La rosa completa, con foto e numeri, sarà pubblicata qui.</span><span lang="en">The full squad, with photos and numbers, will be published here.</span></p><ul class="ro" id="ro-f"></ul></div>
+</div></div>
+<div class="b wh"><div class="in"><h2 style="color:var(--blu)"><span lang="fur">Partidis</span><span lang="it">Partite</span><span lang="en">Matches</span></h2><ul class="pa" id="pa"></ul></div></div>
+<style>
+.kt{background:#0b0a0c;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}.kt .t{padding:clamp(44px,6vw,100px) var(--g)}.kt h2{color:var(--zal)}.kt img{width:100%}
+@media(max-width:820px){.kt{grid-template-columns:minmax(0,1fr)}.kt .t{padding-bottom:0}}
+.tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 14px 14px}.tr img{width:100%;aspect-ratio:4/3;object-fit:cover}@media(max-width:820px){.tr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="kt"><div class="t"><h2><span lang="fur">La acuile e il cavalîr</span><span lang="it">L'aquila e il cavaliere</span><span lang="en">The eagle and the knight</span></h2><p class="lead" style="margin:26px 0 0"><span lang="fur">Une maie blu cu la acuile dal Friûl, une blancje cul cavalîr che al puarte la bandiere.</span><span lang="it">Una maglia blu con l'aquila del Friuli, una bianca con il cavaliere che porta la bandiera.</span><span lang="en">A blue shirt with the eagle of Friûl, a white one with the knight carrying the flag.</span></p></div><img src="foto/maiis.jpg" width="1300" height="1950" alt="Lis dôs maiis de Selezion, blu cu la acuile e blancje cul cavalîr" loading="lazy"></div>
+<img class="fu" src="foto/une-lenghe.jpg" width="2080" height="1170" alt="La Selezion cul strisson Une lenghe, une tiere, un popul" loading="lazy">
+<div class="blu b"><div class="in duo"><h2><span lang="fur">Friûl–Groenlande, 5–0</span><span lang="it">Friuli–Groenlandia, 5-0</span><span lang="en">Friûl–Greenland, 5–0</span></h2><p class="lead" style="margin:0"><span lang="fur">Ai 31 di Mai dal 2026 a son rivâts a Manzan i zuiadôrs de Groenlande. Cu la partide, ancje la visite al Cjistiel di Udin e ae Societât Filologjiche: doi popui piçui, une grande amicizie.</span><span lang="it">Il 31 maggio 2026 sono arrivati a Manzano i giocatori della Groenlandia. Con la partita, la visita al Castello di Udine e alla Società Filologica: due popoli piccoli, una grande amicizia.</span><span lang="en">On 31 May 2026 the players of Greenland came to Manzan. Along with the match, they visited the Castle of Udin and the Friulian Philological Society: two small peoples, one great friendship.</span></p></div></div>
+<div class="tr wh" style="padding-top:14px"><img src="foto/groenlande-2.jpg" alt="La delegazion de Groenlande sul Cjistiel di Udin cu lis dôs bandieris" loading="lazy"><img src="foto/groenlande-3.jpg" alt="La Groenlande ricevude in Cjistiel a Udin" loading="lazy"><img src="foto/groenlande-1.jpg" alt="La bandiere dal Friûl e chê de Groenlande te sede de Filologjiche" loading="lazy"></div>
+<div class="gh" style="padding-top:clamp(40px,5vw,80px)"><h2 style="color:var(--blu)">Album</h2><div class="fr"><button id="s-p" aria-label="Indaûr"><svg viewBox="0 0 24 24"><path d="M15 3l-9 9 9 9" fill="none" stroke="currentColor" stroke-width="3.5"/></svg></button><button id="s-n" aria-label="Indevant"><svg viewBox="0 0 24 24"><path d="M9 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="3.5"/></svg></button></div></div>
+<ul class="ga gw" id="gs" tabindex="0" aria-label="Album"></ul><div style="height:clamp(40px,5vw,80px)"></div>
+</section>
+
+<!-- ================= FURL-RUN ================= -->
+<section data-v="furl-run" hidden>
+<style>
+.fh{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);min-height:min(820px,calc(100svh - var(--h)))}.fh .t{padding:clamp(34px,5vw,80px) var(--g);display:flex;flex-direction:column;justify-content:center}
+.fh>img{width:100%;height:100%;object-fit:cover;max-height:920px}.fh h1{font-size:clamp(96px,17.5vw,300px)}
+@media(max-width:820px){.fh{grid-template-columns:minmax(0,1fr)}}
+.nm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.nm .x{font-size:clamp(76px,15vw,250px);color:var(--blu);line-height:.8}.nm span{font-weight:700;font-size:clamp(16px,1.7vw,24px);display:block;margin-top:12px}
+.mg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,70px);align-items:center}
+#map{width:100%;max-height:min(880px,92svh);height:auto}#map .f{fill:#0e2c66;stroke:#28508f;stroke-width:.7}#map .c{fill:#17408c;stroke:#4c7ccc;stroke-width:.8;transition:fill .35s;cursor:pointer}#map .c.on{fill:var(--zal);stroke:var(--not)}
+#map .p{fill:none;stroke:#fff;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}#map .q{fill:var(--blu);stroke:#fff;stroke-width:4}
+.ct .x{font-size:clamp(58px,8.6vw,140px);color:var(--zal);min-height:1.76em;display:flex;align-items:flex-end;overflow-wrap:anywhere}.ct output{display:block;margin:14px 0 6px;font-weight:700}
+.ct input{width:100%;height:44px;accent-color:var(--zal);cursor:pointer;margin:0}
+.ga{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g) 12px;scroll-padding:0 var(--g);list-style:none;margin:0}.ga li{flex:0 0 min(78vw,430px);scroll-snap-align:start}.ga img{width:100%;aspect-ratio:3/4;object-fit:cover}.ga p{margin:10px 0 0;font-weight:700}
+.gw li{flex-basis:min(86vw,900px)}.gw img{aspect-ratio:3/2}
+.gh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;padding:clamp(56px,7vw,110px) var(--g) 30px}.fr{display:flex;gap:8px}.fr button{flex:none;width:54px;height:54px;border:0;border-radius:50%;background:var(--blu);color:#fff;cursor:pointer;padding:15px}.fr button:hover{background:var(--not)}
+@media(max-width:820px){.mg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="blu fh"><div class="t"><h1>FURL-<br>RUN</h1><p class="x" style="font-size:clamp(40px,5vw,80px);margin:22px 0 0">La corse pal furlan</p>
+<p class="lead" style="margin:18px 0 0"><span lang="fur">Nissun cronometri, nissune classifiche. Tu jentris e tu jessis dal percors cuant che tu vuelis, e tu coris pe tô lenghe.</span><span lang="it">Nessun cronometro, nessuna classifica. Entri ed esci dal percorso quando vuoi, e corri per la tua lingua.</span><span lang="en">No clock, no rankings. Join and leave the route whenever you like, and run for your language.</span></p></div>
+<img src="foto/testimoni.jpg" alt="Il testimoni de FURL-RUN cu la acuile e la bandiere dal Friûl"></div>
+<div class="zal b"><div class="in nm"><div><div class="x">120</div><span><span lang="fur">chilometris</span><span lang="it">chilometri</span><span lang="en">kilometres</span></span></div><div><div class="x">26</div><span><span lang="fur">Comuns</span><span lang="it">Comuni</span><span lang="en">towns</span></span></div><div><div class="x">12</div><span><span lang="fur">oris, de albe ae sere</span><span lang="it">ore, dall'alba alla sera</span><span lang="en">hours, dawn to dusk</span></span></div></div></div>
+<div class="not b"><div class="in mg"><svg id="map" role="img" aria-label="Mape dal percors 2026, di Aquilee a Glemone"></svg>
+<div class="ct"><h2 style="color:#fff"><span lang="fur">Di Aquilee a Glemone</span><span lang="it">Da Aquileia a Gemona</span><span lang="en">From Aquilee to Glemone</span></h2><p class="lead" style="margin:18px 0 10px"><span lang="fur">La prime edizion, ai 12 di Avrîl dal 2026. Môf il cursôr e cor ancje tu.</span><span lang="it">La prima edizione, il 12 aprile 2026. Muovi il cursore e corri anche tu.</span><span lang="en">The first edition, 12 April 2026. Move the slider and run it yourself.</span></p>
+<div class="x" id="cn" aria-live="polite"></div><output id="co" for="cr"></output><input type="range" id="cr" min="1" max="26" value="26" aria-label="Comun"><div class="bts"><button class="bt" id="pl"><span lang="fur">Fâs partî la corse</span><span lang="it">Fai partire la corsa</span><span lang="en">Start the run</span></button></div></div></div></div>
+<style>
+.le{background:#f8e4b4;color:#3b1236}.le h2{color:#6b2160}.le .co2{columns:2;column-gap:clamp(30px,5vw,80px);margin-top:clamp(28px,4vw,56px)}.le .co2 p{max-width:none;break-inside:avoid;font-size:19px;margin:0 0 1.1em}.le .x{color:#1e3fa0;font-size:clamp(44px,6.4vw,104px);margin-top:clamp(30px,4vw,64px)}
+@media(max-width:820px){.le .co2{columns:1}}
+.an{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,60px);align-items:end;margin-top:clamp(28px,4vw,60px)}.an img{width:100%}.an .x{font-size:clamp(50px,6vw,100px);color:#1e3fa0;margin:18px 0 8px}.an p{margin:0}@media(max-width:820px){.an{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="blu b"><div class="in duo"><h2><span lang="fur">Un messaç segret</span><span lang="it">Un messaggio segreto</span><span lang="en">A secret message</span></h2><p class="lead" style="margin:0"><span lang="fur">Il testimoni al à puartât par 120 chilometris une letare di trê inteletuâi furlans. Nissun nol saveve ce che al jere scrit. A Glemone le àn vierte e lete a vôs alte, e e diseve cussì.</span><span lang="it">Il testimone ha portato per 120 chilometri una lettera di tre intellettuali friulani. Nessuno sapeva cosa ci fosse scritto. A Gemona è stata aperta e letta ad alta voce, e diceva così, in friulano.</span><span lang="en">For 120 kilometres the baton carried a letter by three Friulian intellectuals. Nobody knew what it said. In Glemone it was opened and read aloud, in Friulian, and this is what it said.</span></p></div></div>
+<div class="le b"><div class="in" lang="x"><h2>O sin aghe che e cor</h2><div class="co2">
+<p>O sin furlans di lenghe furlane e o sin achì. Di Aquilee a Glemone, planc a planc, o vin marcade la furlanetât inlidrisade te nestre tiere. O vin dimostrât che il Friûl al è vîf e al cor viers il doman. La nestre no je stade la corse frenetiche di cui che al à pierdût la strade, ma il pas batût di cui che al sa che ogni grant travuart al premie la costance e no la premure. O sin un popul che al à imparât a misurâ il timp no cul orloi, ma cu la fadie dai braçs e la fuarce dal pinsîr.</p>
+<p>O sin i fîs e lis fiis dal Orcolat, ma o sin ancje i paris e lis maris de Rinassite. Intal ’76 la tiere nus à sdrondenât par distruzinus, ma e à cjatât un popul che nol saveve ce che al vûl dî rindisi. No vin spietât ordins di lontan, si sin cjalâts intai voi, o vin strent i dincj e o vin ricostruît piere su piere, anime su anime. Il polvar des nestris cjasis al è deventât il ciment de nestre cooperazion, nissun nol è restât indaûr, parcè che in Friûl il «nô» al ven simpri prime dal «jo». La nestre gjenerositât e je tant che il nestri caratar: garbe difûr, dure tant che la piere, ma fonde e cence fin une volte morestade la scuarce.</p>
+<p>O sin tiere di confins che a àn refudât di jessi mûrs. Par secui altris a àn segnât liniis su lis nestris mapis, imponintnus vueris e uniformis che no nus apartignivin. Ma nô o vin mudât chês feridis in puints. Il nestri Friûl al è une puarte spalancade su la Europe: une crosere di aiars latins, slâfs e gjermanics che si fondin intune armonie plurâl.</p>
+<p>O sin un popul di pâs e la nestre lenghe, la Marilenghe, no à peraulis pe vuere; e je une lenghe che e profume di fogolâr e di rispiet. Cjalait la nestre bandiere: chê acuile di aur su font celest e je un simbul di libertât, che e svuale alte parsore des valadis, e che nus ricuarde che la vere fuarce no sta intal dominâ, ma intal protezi.</p>
+<p>O sin la cjarece dai monts e il respîr dal mâr. E vuê o vin corût pal Friûl tant che al cor il Tiliment, il nestri re salvadi, il flum che nol divît il nestri popul, ma che lu unìs intun unic destin. Cul Tiliment e cor la nestre storie e al lûs il nestri doman: un flum fradi, salvadi, libar, che nus insegne che la identitât no je une dighe che e isole, ma un flus che al puarte vite. La nestre identitât e je tant che il Tiliment: un patrimoni vîf.</p>
+<p>E la nestre lenghe, il furlan, e je cifre distintive di cheste identitât, il mieç simbolic che nus caraterize tant che popul, che al conte cui che o sin e indulà che o vivìn. Vuê o corìn no par rivâ prins, ma par ricuardâ cui che o sin. Par disi che o sin achì, in Friûl e par furlan, cui braçs spalancâts par dâur il bon acet a dutis e a ducj chei che a varan gust di jessi part di chest nestri popul braurôs e di condividi cun noaltris la responsabilitât e l’onôr di puartâ il furlan intal avignî.</p></div>
+<div class="x">Vive il Friûl che al fevele furlan!</div></div></div>
+<div class="gh"><h2 style="color:var(--blu)"><span lang="fur">La prime edizion</span><span lang="it">La prima edizione</span><span lang="en">The first edition</span></h2><div class="fr"><button id="g-p" aria-label="Indaûr"><svg viewBox="0 0 24 24"><path d="M15 3l-9 9 9 9" fill="none" stroke="currentColor" stroke-width="3.5"/></svg></button><button id="g-n" aria-label="Indevant"><svg viewBox="0 0 24 24"><path d="M9 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="3.5"/></svg></button></div></div>
+<ul class="ga" id="ga" tabindex="0" aria-label="Fotos"></ul>
+<div class="le b" style="margin-top:clamp(56px,7vw,110px)"><div class="in"><h2><span lang="fur">Ogni an une scrite gnove</span><span lang="it">Ogni anno una scritta nuova</span><span lang="en">New lettering every year</span></h2><div class="an">
+<div><img src="foto/furl-run-2026.jpg" width="1400" height="982" alt="Scrite de prime edizion: Friûl, la corse pal furlan, FURL-RUN" loading="lazy"><div class="x">12.4.2026</div><p class="lead"><span lang="fur">Di Aquilee a Glemone.</span><span lang="it">Da Aquileia a Gemona.</span><span lang="en">From Aquilee to Glemone.</span></p></div>
+<div><img src="foto/furl-run-2027.jpg" width="1200" height="738" alt="FURL-RUN 2027, scrit a mosaic" loading="lazy"><div class="x">11.4.2027</div><p class="lead"><span lang="fur">Di Glemone a Aquilee, tal an dai 950 agns de Patrie dal Friûl. Percors e tapis a saran publicâts chi.</span><span lang="it">Da Gemona ad Aquileia, nell'anno dei 950 anni della Patria del Friuli. Percorso e tappe saranno pubblicati qui.</span><span lang="en">From Glemone to Aquilee, in the 950th year of the Patrie dal Friûl. Route and stages will be published here.</span></p></div></div></div></div>
+</section>
+
+<!-- ================= PREMIS ================= -->
+<section data-v="premis" hidden>
+<style>
+.ph{background:#0a0603;color:#fff;position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}.ph .t{padding:clamp(40px,6vw,90px) 0 clamp(40px,6vw,90px) var(--g);position:relative;z-index:1}.ph h1{font-size:clamp(84px,14.5vw,236px);color:var(--zal)}
+.ph img{width:125%;max-width:none;margin-left:-25%;-webkit-mask:linear-gradient(90deg,transparent,#000 35%);mask:linear-gradient(90deg,transparent,#000 35%)}
+@media(max-width:820px){.ph{grid-template-columns:minmax(0,1fr)}.ph .t{padding:36px var(--g) 0}.ph img{width:100%;margin:0;-webkit-mask:linear-gradient(transparent,#000 22%);mask:linear-gradient(transparent,#000 22%)}}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:18px 50px;border-top:3px solid var(--blu);padding:26px 0 50px}.ed>div .x{font-size:clamp(90px,12vw,190px);line-height:.78;color:var(--blu)}
+.ed ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 34px}.ed li .x{font-size:clamp(34px,3.5vw,54px)}.ed li span{display:block;margin-top:6px}
+@media(max-width:820px){.ed,.ed ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="ph"><div class="t"><h1>Acuile Sportive Furlane</h1><p class="lead" style="margin-top:26px"><span lang="fur">Une gnot ogni Zenâr, tal Salon dal Popul dal Comun di Udin, par dî graciis a cui che al à fat grant il sport furlan.</span><span lang="it">Una notte ogni gennaio, nel Salone del Popolo del Comune di Udine, per dire grazie a chi ha fatto grande lo sport friulano.</span><span lang="en">One night every winter, in the Salon dal Popul in Udin, to thank those who made Friulian sport great.</span></p></div><img src="foto/premi.jpg" alt="Il premi di veri cu la acuile"></div>
+<div class="zal b"><div class="in duo"><h2 style="color:var(--blu)"><span lang="fur">Cuarte edizion, Zenâr 2027</span><span lang="it">Quarta edizione, gennaio 2027</span><span lang="en">Fourth edition, January 2027</span></h2><p class="lead" style="margin:0"><span lang="fur">La date e i premiâts de gnove edizion a saran anunciâts chi.</span><span lang="it">La data e i premiati della nuova edizione saranno annunciati qui.</span><span lang="en">The date and the new winners will be announced here.</span></p></div></div>
+<div class="b wh"><div class="in"><h2 style="color:var(--not);margin-bottom:clamp(28px,4vw,60px)"><span lang="fur">Albo des acuilis</span><span lang="it">Albo delle aquile</span><span lang="en">Roll of eagles</span></h2><div id="al"></div></div></div>
+</section>
+
+<!-- ================= COPE ================= -->
+<section data-v="cope" hidden>
+<style>
+.ch{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) min(23vw,370px) minmax(0,1fr);align-items:center;justify-content:center;padding:clamp(20px,2vw,32px) var(--g) 0}.ch h1{display:contents;font-size:clamp(84px,21vw,360px)}.ch h1 span{font-size:min(17.6vw,330px);line-height:.8;position:relative;z-index:1}.ch h1 span:first-child{text-align:right;order:1}.ch h1 span:last-child{order:3}.ch img{order:2;width:100%;margin-bottom:-14%}
+@media(max-width:820px){.ch{grid-template-columns:minmax(0,1fr) 50vw;align-items:start;padding-top:30px}.ch h1 span{font-size:31vw;grid-column:1;order:0!important;text-align:left!important}.ch img{grid-column:2;grid-row:1/4;margin-bottom:-30%}}
+.ft{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(24px,4vw,64px)}.ft .x{font-size:clamp(60px,7vw,116px);color:var(--blu);line-height:.86}.ft p{margin:12px 0 0}@media(max-width:820px){.ft{grid-template-columns:minmax(0,1fr)}}
+.cf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0 14px 14px}.cf img{width:100%}.fe img{aspect-ratio:4/3;object-fit:cover;height:100%}@media(max-width:820px){.cf{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="blu ch"><h1><span>Cope</span> <span>Friûl</span></h1><img src="foto/cope-sagome.webp" width="720" height="1353" alt="La Cope Friûl sul pedestal de ASF"></div>
+<div class="zal b" style="position:relative"><div class="in ft"><div><div class="x">13</div><p class="lead"><span lang="fur">scuadris di Tierce categorie te prime edizion</span><span lang="it">squadre di Terza categoria nella prima edizione</span><span lang="en">grassroots clubs in the first edition</span></p></div><div><div class="x">Maian</div><p class="lead"><span lang="fur">la prime finâl, ai 2 di Jugn dal 2026</span><span lang="it">la prima finale, il 2 giugno 2026</span><span lang="en">hosted the first final, on 2 June 2026</span></p></div><div><div class="x" style="overflow-wrap:anywhere">Colorêt</div><p class="lead"><span lang="fur">di Montalban, la prime scuadre a alçâ la Cope</span><span lang="it">Colloredo di Monte Albano, la prima squadra ad alzare la Coppa</span><span lang="en">di Montalban, the first club to lift the Cup</span></p></div></div></div>
+<div class="cf wh" style="padding-top:14px"><img src="foto/cope-vitorie.jpg" alt="I vincidôrs a alcin la Cope sot dal arc di CrediFriuli" loading="lazy"><img src="foto/cope-scuadre.jpg" alt="La scuadre vincidore in foto cu la Cope" loading="lazy"></div>
+<style>.lc{width:min(100%,460px);justify-self:center}</style>
+<div class="b wh"><div class="in duo"><img class="lc" src="foto/logo-cope.jpg" alt="Logo de Cope Friûl" loading="lazy"><div><h2 style="color:var(--blu)"><span lang="fur">Il balon dai paîs</span><span lang="it">Il calcio dei paesi</span><span lang="en">Village football</span></h2><p class="lead" style="margin-top:24px"><span lang="fur">La Cope e je pes societâts di Tierce categorie cun sede tai Comuns furlans de ACLiF. Un torneu che al fevele furlan.</span><span lang="it">La Coppa è per le società di Terza categoria con sede nei Comuni friulani dell'ACLiF. Un torneo che parla friulano.</span><span lang="en">The Cup is open to grassroots clubs based in the Friulian towns of ACLiF. A tournament that speaks Friulian.</span></p><p class="lead"><span lang="fur">Tal 2027 e torne, cun plui scuadris.</span><span lang="it">Nel 2027 torna, con più squadre.</span><span lang="en">It returns in 2027, with more clubs.</span></p><p><span lang="fur">In colaborazion cu la LND Friûl-Vignesie Julie. Trofeu CrediFriuli.</span><span lang="it">In collaborazione con la LND Friuli Venezia Giulia. Trofeo CrediFriuli.</span><span lang="en">With LND Friuli Venezia Giulia. CrediFriuli Trophy.</span></p></div></div></div>
+</section>
+
+<!-- ================= SOSTEN ================= -->
+<section data-v="sosten" hidden>
+<style>
+.so{perspective:1400px}.ts{position:relative;overflow:hidden;width:min(100%,600px);aspect-ratio:1.586;background:linear-gradient(120deg,#0b2a63,var(--not) 60%);color:#fff;border-radius:22px;padding:6%;display:flex;flex-direction:column;justify-content:flex-end;justify-self:center;box-shadow:0 30px 60px #071d4955;transform:rotateY(-14deg) rotateX(6deg) rotate(-3deg);transition:transform .5s}.ts:hover{transform:none}
+.ts>img{position:absolute;right:-12%;top:-9%;width:62%}.ts .x{position:relative;font-size:clamp(30px,4vw,60px);color:#fff}.ts span{position:relative;margin-top:6px}
+.ri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(20px,4vw,60px)}.ri .x{font-size:clamp(50px,7.4vw,120px);color:var(--zal)}@media(max-width:820px){.ri{grid-template-columns:minmax(0,1fr)}}
+.pr{display:flex;flex-wrap:wrap;gap:30px clamp(40px,8vw,130px);align-items:center;margin-top:40px}.pr .x{font-size:clamp(50px,5.4vw,84px);color:var(--not)}.pr img{width:min(100%,430px)}
+</style>
+<div class="zal b"><div class="in duo so"><div><h1 style="color:var(--blu);font-size:clamp(84px,14vw,230px)"><span lang="fur">Sosten la ASF</span><span lang="it">Sostieni l'ASF</span><span lang="en">Support ASF</span></h1><p class="lead" style="margin-top:26px"><span lang="fur">Cun 20 euros tu deventis sostignidôr. O sin ducj volontaris: il to jutori al va in corsis, copis, cors e maiis.</span><span lang="it">Con 20 euro diventi sostenitore. Siamo tutti volontari: il tuo aiuto va in corse, coppe, corsi e maglie.</span><span lang="en">For 20 euros you become a supporter. We are all volunteers: your help goes into runs, cups, courses and shirts.</span></p>
+<div class="bts"><a class="bt" href="mailto:associazionsportivefurlane@gmail.com?subject=Tessare%20sostignid%C3%B4r"><span lang="fur">Domande la tô tessare</span><span lang="it">Richiedi la tua tessera</span><span lang="en">Ask for your card</span></a></div><p style="margin:14px 0 0;overflow-wrap:anywhere">associazionsportivefurlane@gmail.com</p></div>
+<div class="ts"><img src="foto/steme-aur.webp" alt="" loading="lazy"><div class="x"><span lang="fur">Sostignidôr</span><span lang="it">Sostenitore</span><span lang="en">Supporter</span></div><span>2027 · <span lang="fur">disen di esempli</span><span lang="it">grafica d'esempio</span><span lang="en">sample design</span></span></div></div></div>
+<div class="blu b"><div class="in ri"><div class="x"><span lang="fur">La tessare</span><span lang="it">La tessera</span><span lang="en">The card</span></div><div class="x"><span lang="fur">La spile</span><span lang="it">La spilla</span><span lang="en">The pin</span></div><div class="x"><span lang="fur">5 adesîfs</span><span lang="it">5 adesivi</span><span lang="en">5 stickers</span></div></div></div>
+<div class="b wh"><div class="in"><h2 style="color:var(--blu)">Main partner</h2><div class="pr"><div class="x">Carrservice</div><img src="foto/credifriuli.jpg" alt="BCC Credifriuli, Gruppo BCC Iccrea" loading="lazy"></div></div></div>
+</section>
+</main>
+
+<style>
+footer{padding:clamp(50px,6vw,90px) var(--g) 40px;overflow:hidden}footer .in{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr);gap:34px clamp(30px,6vw,100px);align-items:center}footer img{width:clamp(130px,15vw,230px)}footer .x{font-size:clamp(50px,6vw,96px);color:var(--zal)}footer p{margin:0 0 8px}
+@media(max-width:820px){footer .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="not"><div class="in"><img src="logo-zal.svg" alt="ASF"><div class="x">Associazion Sportive Furlane</div><div><p style="overflow-wrap:anywhere"><a href="mailto:associazionsportivefurlane@gmail.com">associazionsportivefurlane@gmail.com</a></p><p><a href="https://retfurlane.eu/">Rêt Furlane</a></p><p>C.F. / P. IVA 03101410300</p></div></div></footer>
+
+<script src="dati.js"></script>
+<script src="mape.js"></script>
+<script>{
+const D=document,$=i=>D.getElementById(i),R=D.documentElement;
+const s3=(f,i,e)=>`<span lang="fur">${f}</span><span lang="it">${i}</span><span lang="en">${e}</span>`;
+const t=v=>Array.isArray(v)?s3(...v):v;
+const M={fur:['Zenâr','Fevrâr','Març','Avrîl','Mai','Jugn','Lui','Avost','Setembar','Otubar','Novembar','Dicembar'],it:['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+const dt=d=>{const[y,m,g]=d.split('-').map(Number);return s3(`${g} di ${M.fur[m-1]} ${y}`,`${g} ${M.it[m-1]} ${y}`,`${g} ${M.en[m-1]} ${y}`)};
+/* rosis */
+const fig=([n,a,b,f])=>`<li class="zu">${f?`<img src="${f}" alt="" loading="lazy">`:''}<div class="x nu">${n}</div><span>${a}</span><div class="x co">${b}</div></li>`;
+$('ro-m').innerHTML=ROSE.m.map(fig).join('');$('ro-f').innerHTML=ROSE.f.map(fig).join('');$('nf').hidden=ROSE.f.length>0;
+for(const k of['m','f'])$('t-'+k).onclick=()=>{for(const j of['m','f']){$('r-'+j).hidden=j!==k;$('t-'+j).setAttribute('aria-pressed',j===k)}};
+/* partidis */
+$('pa').innerHTML=PARTIDIS.map(p=>{const w=p.r&&(p.a==='Friûl'?p.r[0]>p.r[1]:p.r[1]>p.r[0]);return`<li class="${w?'w':''}"><div><strong>${dt(p.d)}</strong><br>${t(p.l)} · ${p.g==='f'?s3('feminine','femminile','women'):s3('masculine','maschile','men')}</div><div class="x h">${t(p.a)}</div><div class="x s">${p.r?p.r.join('–'):'–'}</div><div class="x">${t(p.b)}</div></li>`}).join('');
+/* premis */
+$('al').innerHTML=PREMIS.map(e=>`<div class="ed"><div><div class="x">${e.n}ᵉ</div><p style="margin:14px 0 0"><strong>${dt(e.d)}</strong></p></div><ul>${e.v.map(v=>`<li><div class="x">${v[0]}</div>${s3(v[1],v[2],v[3])}</li>`).join('')}</ul></div>`).join('').replace(/ᵉ/g,'');
+/* galarie */
+for(const[i,k,p,n]of[ ['ga','furlrun','g-p','g-n'],['gs','selezion','s-p','s-n'] ]){const G=$(i);G.innerHTML=FOTOS[k].map(f=>`<li><img src="${f[0]}" alt="" loading="lazy"><p>${s3(f[1],f[2],f[3])}</p></li>`).join('');const mv=d=>G.scrollBy({left:d*G.firstElementChild.offsetWidth,behavior:'smooth'});$(p).onclick=()=>mv(-1);$(n).onclick=()=>mv(1);G.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();mv(d)}}}
+/* viertidure: il capitani e la tedofore si dan il cambi */
+const he=$('he');let hold=false;D.querySelectorAll('[data-h]').forEach(a=>{a.onmouseenter=a.onfocus=()=>{hold=true;he.dataset.f=a.dataset.h};a.onmouseleave=a.onblur=()=>hold=false});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!hold&&!D.hidden)he.dataset.f=1-he.dataset.f},7000);
+/* mape */
+const T=MAPE.tapis,S=$('map');S.setAttribute('viewBox','330 250 560 740');
+const pt=T.map(c=>[c[2],c[3]]);
+const sm=n=>{let d='M'+pt[0];for(let i=0;i<n-1;i++){const a=pt[i-1]||pt[i],b=pt[i],c=pt[i+1],e=pt[i+2]||c,q=7;d+=`C${b[0]+(c[0]-a[0])/q},${b[1]+(c[1]-a[1])/q} ${c[0]-(e[0]-b[0])/q},${c[1]-(e[1]-b[1])/q} ${c}`}return d};
+S.innerHTML=`<path class="f" d="${MAPE.fonts}"/>`+T.map((c,i)=>`<path class="c" data-i="${i+1}" d="${c[4]}"/>`).join('')+'<path class="p" style="stroke:#071d49;stroke-width:9"/><path class="p"/><circle class="q" r="11"/>';
+const cs=[...S.querySelectorAll('.c')],ps=[...S.querySelectorAll('.p')],q=S.querySelector('.q');let tm=0;
+function at(n){cs.forEach((c,i)=>c.classList.toggle('on',i<n));const d=sm(n);ps.forEach(p=>p.setAttribute('d',d));q.setAttribute('cx',pt[n-1][0]);q.setAttribute('cy',pt[n-1][1]);const c=T[n-1];$('cn').innerHTML='<span>'+(R.dataset.l==='it'?c[1]:c[0])+'</span>';$('co').textContent=({fur:'Comun ',it:'Comune ',en:'Town '})[R.dataset.l]+n+' / '+T.length;$('cr').value=n}
+const stop=()=>{clearInterval(tm);tm=0};
+$('cr').oninput=e=>{stop();at(+e.target.value)};S.onclick=e=>{const i=e.target.dataset.i;if(i){stop();at(+i)}};
+$('pl').onclick=()=>{stop();let n=1;at(1);tm=setInterval(()=>{if(++n>T.length)return stop();at(n)},380)};
+/* lenghe, dîs, pagjinis */
+const[Y,m0,g0]=FURL_RUN.split('-').map(Number),n0=new Date();const dd=Math.round((Date.UTC(Y,m0-1,g0)-Date.UTC(n0.getFullYear(),n0.getMonth(),n0.getDate()))/864e5);$('dis').textContent=Math.max(0,dd);
+function lang(l){R.dataset.l=l;R.lang=l;for(const k of['fur','it','en'])$('l-'+k).setAttribute('aria-pressed',k===l);at(+$('cr').value);try{localStorage.setItem('asf-l',l)}catch(e){}}
+for(const k of['fur','it','en'])$('l-'+k).onclick=()=>lang(k);
+const V=[...D.querySelectorAll('[data-v]')];
+function go(){const h=location.hash.slice(1),k=V.some(v=>v.dataset.v===h)?h:'home';V.forEach(v=>v.hidden=v.dataset.v!==k);D.querySelectorAll('header nav a').forEach(a=>a.hash==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const n=$('nv'),c=n.querySelector('[aria-current]');if(c)n.scrollLeft=c.offsetLeft-n.offsetLeft-(n.clientWidth-c.offsetWidth)/2;stop();scrollTo(0,0)}
+let l='fur';try{l=localStorage.getItem('asf-l')||'fur'}catch(e){}lang(['fur','it','en'].includes(l)?l:'fur');addEventListener('hashchange',go);go();
+}</script>
+</body></html>
