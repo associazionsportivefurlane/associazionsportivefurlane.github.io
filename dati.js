@@ -51,6 +51,12 @@ const STAFF = [
   [['President','Presidente','President'],'Daniele Puntel']
 ];
 
+const STAFF_F = [
+  [['Mister','Mister','Head coach'],'Marco Rossi'],
+  [['Vice alenadôr','Vice allenatore','Assistant coach'],'Alessandro Campi'],
+  [['Dirigjent','Dirigente','Team manager'],'Domenico Desiati']
+];
+
 /* Europeada 2024, in ordine di gioco: f = fase, b = avversario, n = chi sono, m = marcatori */
 const EUROPEADA = [
   {f:['Gjirons','Gironi','Group stage'], b:'Zile', n:['Slovens in Italie','Sloveni in Italia','Slovenes in Italy'], r:[4,2], m:'Tonizzo, Osso Armellino, Costa, Ruffo (r.)'},
