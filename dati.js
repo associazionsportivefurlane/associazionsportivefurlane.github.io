@@ -34,6 +34,13 @@ const ROSE = {
     [15,'Mattia','Solari','foto/zuiadors/solari-mattia.webp'],[16,'Mattia','Durat','foto/zuiadors/durat-mattia.webp',1],[17,'Omar','Clarini D’Angelo','foto/zuiadors/clarini-dangelo-omar.webp'],[18,'Mattia','Specogna','foto/zuiadors/specogna-mattia.webp'],
     [19,'Nicola','Tonizzo','foto/zuiadors/tonizzo-nicola.webp'],[20,'Enrico','Ruffo','foto/zuiadors/ruffo-enrico.webp']
   ],
+  /* masculine, amichevulis 2025-2026: par rûl, [non, cognon] */
+  a: [
+    [['Portîrs', 'Portieri', 'Goalkeepers'], [['Carlo','Alessio'],['Stefano','De Monte'],['Eric','Spollero'],['Alex','Vidizzoni']]],
+    [['Difensôrs', 'Difensori', 'Defenders'], [['Matteo','Almberger'],['Antonio','Cucchiaro'],['Simone','Duca'],['Alessandro','Gabrieucig'],['Luca','Iuri'],['Filippo','Lavia'],['Cristian','Libri'],['Federico','Mocchiutti'],['Federico','Nadalini'],['Luca','Trevisan'],['Luca','Vettoretto'],['Filippo','Zuliani']]],
+    [['Centricjampiscj', 'Centrocampisti', 'Midfielders'], [['Daniele','Beltrame'],['Igor','Cargnelutti'],['Kevin','Dalla Bona'],['Davide','Del Piero'],['Alessandro','Fabris'],['Manuel','Grillo'],['Luca','Lascala'],['Simone','Lizzi'],['Marco','Michelutto'],['Mattia','Solari'],['Mattia','Specogna'],['Mattia','Strussiat'],['Lorenzo','Venturini']]],
+    [['Atacants', 'Attaccanti', 'Forwards'], [['Riccardo','Comisso'],['Nicola','Corradin'],['Francesco','Costa'],['Tommaso','Del Fabbro'],['Davide','Fiorenzo'],['Giacomo','Lavia'],['Morris','Nagostinis'],['Sebastiano','Sicco'],['Cristian','Zucchiatti']]]
+  ],
   /* feminine: par rûl, [non, cognon] */
   f: [
     [['Portieris', 'Portieri', 'Goalkeepers'], [['Valentina','Dorbolò'],['Serena','Ferroli'],['Naike','Turchet']]],
@@ -46,6 +53,7 @@ const ROSE = {
 const STAFF = [
   [['Mister','Mister','Head coach'],'Mauro Lizzi'],
   [['Vice alenadôr','Vice allenatore','Assistant coach'],'Devid Trangoni'],
+  [['Preparadôr dai portîrs','Preparatore dei portieri','Goalkeeping coach'],'Franco Toso'],
   [['Fisioterapist','Fisioterapista','Physiotherapist'],'Alessandro Galasso'],
   [['Dirigjents','Dirigenti','Team managers'],'Gabriele Violino, Rizzardo Piani, Simone Specogna'],
   [['President','Presidente','President'],'Daniele Puntel']
@@ -54,6 +62,7 @@ const STAFF = [
 const STAFF_F = [
   [['Mister','Mister','Head coach'],'Marco Rossi'],
   [['Vice alenadôr','Vice allenatore','Assistant coach'],'Alessandro Campi'],
+  [['Preparadôr des portieris','Preparatore delle portiere','Goalkeeping coach'],'Franco Toso'],
   [['Dirigjents','Dirigenti','Team managers'],'Domenico Desiati, Gabriele Violino'],
   [['President','Presidente','President'],'Daniele Puntel']
 ];
