@@ -4,6 +4,7 @@
 
    APPUNTAMENTI -> APONTAMENTS
    GIOCATORI    -> ROSE.m / ROSE.f : [numero, 'Nome', 'Cognome', 'foto/zuiadors/cognome-nome.webp']
+                   Un 1 alla fine mette il numero davanti alla foto (vedi Lascala).
                    La foto e' facoltativa: senza foto la figurina mostra solo numero e nome.
    STAFF        -> STAFF
    PARTITE      -> EUROPEADA (2024) e PARTIDIS (amichevoli)
@@ -26,12 +27,12 @@ const APONTAMENTS = [
 
 const ROSE = {
   m: [
-    [1,'Manuel','Lizzi'],[2,'Luca','Trevisan'],[3,'Matteo','Almberger'],[4,'Simone','Lizzi'],[5,'Davide','Tosolini'],
-    [6,'Luca','Vettoretto'],[7,'Antonio','Cucchiaro'],[8,'Andrea','Osso Armellino'],
-    [9,'Francesco','Costa','foto/zuiadors/costa-francesco.webp'],[10,'Luca','Lascala'],[11,'Morris','Nagostinis'],
-    [12,'Carlo','Alessio'],[13,'Leonardo','Campana'],[14,'Federico','Nadalini','foto/zuiadors/nadalini-federico.webp'],
-    [15,'Mattia','Solari'],[16,'Mattia','Durat'],[17,'Omar','Clarini D’Angelo'],[18,'Mattia','Specogna'],
-    [19,'Nicola','Tonizzo'],[20,'Enrico','Ruffo']
+    [1,'Manuel','Lizzi','foto/zuiadors/lizzi-manuel.webp'],[2,'Luca','Trevisan','foto/zuiadors/trevisan-luca.webp'],[3,'Matteo','Almberger','foto/zuiadors/almberger-matteo.webp'],[4,'Simone','Lizzi','foto/zuiadors/lizzi-simone.webp'],[5,'Davide','Tosolini','foto/zuiadors/tosolini-davide.webp'],
+    [6,'Luca','Vettoretto','foto/zuiadors/vettoretto-luca.webp'],[7,'Antonio','Cucchiaro','foto/zuiadors/cucchiaro-antonio.webp'],[8,'Andrea','Osso Armellino','foto/zuiadors/osso-armellino-andrea.webp'],
+    [9,'Francesco','Costa','foto/zuiadors/costa-francesco.webp'],[10,'Luca','Lascala','foto/zuiadors/lascala-luca.webp',1],[11,'Morris','Nagostinis','foto/zuiadors/nagostinis-morris.webp'],
+    [12,'Carlo','Alessio','foto/zuiadors/alessio-carlo.webp'],[13,'Leonardo','Campana','foto/zuiadors/campana-leonardo.webp'],[14,'Federico','Nadalini','foto/zuiadors/nadalini-federico.webp'],
+    [15,'Mattia','Solari','foto/zuiadors/solari-mattia.webp'],[16,'Mattia','Durat','foto/zuiadors/durat-mattia.webp'],[17,'Omar','Clarini D’Angelo','foto/zuiadors/clarini-dangelo-omar.webp'],[18,'Mattia','Specogna','foto/zuiadors/specogna-mattia.webp'],
+    [19,'Nicola','Tonizzo','foto/zuiadors/tonizzo-nicola.webp'],[20,'Enrico','Ruffo','foto/zuiadors/ruffo-enrico.webp']
   ],
   f: []
 };
@@ -64,6 +65,8 @@ const PARTIDIS = [
 const FOTOS = {
   selezion: [
     ['foto/trofeu.jpg','Il capitani al alce il trofeu, Flensburg 2024','Il capitano alza il trofeo, Flensburg 2024','The captain lifts the trophy, Flensburg 2024'],
+    ['foto/bandiere.jpg','Lascala cu la bandiere dal Friûl, Flensburg 2024','Lascala con la bandiera del Friuli, Flensburg 2024','Lascala with the flag of Friûl, Flensburg 2024'],
+    ['foto/scivolade.jpg','Osso Armellino e Clarini D’Angelo cuintri Ocitanie','Osso Armellino e Clarini D’Angelo contro l’Occitania','Osso Armellino and Clarini D’Angelo against Occitania'],
     ['foto/tir.jpg','Friûl cuintri Ocitanie, Europeada 2024','Friuli contro Occitania, Europeada 2024','Friûl against Occitania, Europeada 2024'],
     ['foto/friul-sudtirol.jpg','Friûl–Südtirol feminine, Glemone 2026','Friuli–Südtirol femminile, Gemona 2026','Friûl–Südtirol women, Glemone 2026'],
     ['foto/selezion-identitat.jpg','Identitât, autonomie, dirits. Foto: FotoMatch','Identità, autonomia, diritti. Foto: FotoMatch','Identity, autonomy, rights. Photo: FotoMatch'],

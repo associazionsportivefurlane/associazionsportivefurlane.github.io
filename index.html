@@ -169,7 +169,7 @@ nav a.su{background:var(--zal);color:var(--not);padding:12px 20px;border-radius:
 @media(max-width:560px){.ro{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 .zu{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--not);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
 .zu::before{content:"";position:absolute;inset:0;background:url(logo-blu.svg) 50% 34%/128% no-repeat;opacity:.55;transition:transform .5s}.zu:hover::before{transform:scale(1.07)}
-.zu.f::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,var(--not) 82%)}.zu span,.zu .co{z-index:2}.zu .x{position:relative}
+.zu.f::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,var(--not) 82%)}.zu span,.zu .co,.zu.u .nu{z-index:2}.zu .x{position:relative}
 .sf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px 34px;margin:clamp(34px,4vw,60px) 0 0}.sf dd{margin:4px 0 0;font-size:clamp(28px,2.6vw,40px);line-height:.95}.zu .nu{position:absolute;left:14px;top:12px;font-size:clamp(92px,9vw,136px);line-height:.78;color:var(--zal)}
 .zu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}.zu span{position:relative;font-size:17px}.zu .co{font-size:clamp(28px,2.5vw,38px);line-height:.9;overflow-wrap:anywhere}
 .pa{list-style:none;margin:clamp(24px,4vw,56px) 0 0;padding:0}
@@ -316,7 +316,7 @@ const t=v=>Array.isArray(v)?s3(...v):v;
 const M={fur:['Zenâr','Fevrâr','Març','Avrîl','Mai','Jugn','Lui','Avost','Setembar','Otubar','Novembar','Dicembar'],it:['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
 const dt=d=>{const[y,m,g]=d.split('-').map(Number);return s3(`${g} di ${M.fur[m-1]} ${y}`,`${g} ${M.it[m-1]} ${y}`,`${g} ${M.en[m-1]} ${y}`)};
 /* rosis */
-const fig=([n,a,b,f])=>`<li class="zu${f?' f':''}"><div class="x nu">${n}</div>${f?`<img src="${f}" alt="" loading="lazy">`:''}<span>${a}</span><div class="x co">${b}</div></li>`;
+const fig=([n,a,b,f,u])=>`<li class="zu${f?' f':''}${u?' u':''}"><div class="x nu">${n}</div>${f?`<img src="${f}" alt="" loading="lazy">`:''}<span>${a}</span><div class="x co">${b}</div></li>`;
 $('ro-m').innerHTML=ROSE.m.map(fig).join('');$('ro-f').innerHTML=ROSE.f.map(fig).join('');$('nf').hidden=ROSE.f.length>0;
 for(const k of['m','f'])$('t-'+k).onclick=()=>{for(const j of['m','f']){$('r-'+j).hidden=j!==k;$('t-'+j).setAttribute('aria-pressed',j===k)}};
 $('sf').innerHTML=STAFF.map(f=>`<div><dt>${t(f[0])}</dt><dd class="x">${f[1]}</dd></div>`).join('');
