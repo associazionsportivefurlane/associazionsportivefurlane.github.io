@@ -30,8 +30,8 @@ const ROSE = {
     [1,'Carlo','Alessio','foto/zuiadors/alessio-carlo.webp'],[2,'Luca','Trevisan','foto/zuiadors/trevisan-luca.webp'],[3,'Matteo','Almberger','foto/zuiadors/almberger-matteo.webp'],[4,'Simone','Lizzi','foto/zuiadors/lizzi-simone.webp'],[5,'Davide','Tosolini','foto/zuiadors/tosolini-davide.webp'],
     [6,'Luca','Vettoretto','foto/zuiadors/vettoretto-luca.webp'],[7,'Antonio','Cucchiaro','foto/zuiadors/cucchiaro-antonio.webp'],[8,'Andrea','Osso Armellino','foto/zuiadors/osso-armellino-andrea.webp'],
     [9,'Francesco','Costa','foto/zuiadors/costa-francesco.webp'],[10,'Luca','Lascala','foto/zuiadors/lascala-luca.webp',1],[11,'Morris','Nagostinis','foto/zuiadors/nagostinis-morris.webp'],
-    [12,'Manuel','Lizzi','foto/zuiadors/lizzi-manuel.webp'],[13,'Leonardo','Campana','foto/zuiadors/campana-leonardo.webp'],[14,'Federico','Nadalini','foto/zuiadors/nadalini-federico.webp'],
-    [15,'Mattia','Solari','foto/zuiadors/solari-mattia.webp'],[16,'Mattia','Durat','foto/zuiadors/durat-mattia.webp'],[17,'Omar','Clarini D’Angelo','foto/zuiadors/clarini-dangelo-omar.webp'],[18,'Mattia','Specogna','foto/zuiadors/specogna-mattia.webp'],
+    [12,'Manuel','Lizzi','foto/zuiadors/lizzi-manuel.webp',1],[13,'Leonardo','Campana','foto/zuiadors/campana-leonardo.webp'],[14,'Federico','Nadalini','foto/zuiadors/nadalini-federico.webp'],
+    [15,'Mattia','Solari','foto/zuiadors/solari-mattia.webp'],[16,'Mattia','Durat','foto/zuiadors/durat-mattia.webp',1],[17,'Omar','Clarini D’Angelo','foto/zuiadors/clarini-dangelo-omar.webp'],[18,'Mattia','Specogna','foto/zuiadors/specogna-mattia.webp'],
     [19,'Nicola','Tonizzo','foto/zuiadors/tonizzo-nicola.webp'],[20,'Enrico','Ruffo','foto/zuiadors/ruffo-enrico.webp']
   ],
   f: []
