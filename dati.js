@@ -91,10 +91,20 @@ const PREMIS = [
     ['Andrea Marcon','Dirigjent','Dirigente','Sports executive'],
     ['Brigata Rualis','Premi speciâl','Premio speciale','Special award']]},
   {n:2, d:'2025-01-30', v:[
+    ['Sintayehu Vissa','Acuile assolude · atletiche','Aquila assoluta · atletica','Eagle of the year · athletics'],
+    ['Davide Stella','Zovine acuile · ciclisim','Giovane aquila · ciclismo','Young eagle · cycling'],
+    ['Giada Rossi','Atlete paralimpiche · tenis di taule','Atleta paralimpica · tennistavolo','Paralympic athlete · table tennis'],
     ['Mara Navarria','Premi ae cariere · scherme','Premio alla carriera · scherma','Career award · fencing'],
-    ['Giada Rossi','Atlete paralimpiche','Atleta paralimpica','Paralympic athlete'],
-    ['Gianni De Paoli','Premi speciâl · CDA Talmassons','Premio speciale · CDA Talmassons','Special award · CDA Talmassons']]},
+    ['SMaL','Societât sportive · gjinastiche artistiche','Società sportiva · ginnastica artistica','Sports club · artistic gymnastics'],
+    ['Francesca Spangaro','Gjornaliste sportive','Giornalista sportiva','Sports journalist'],
+    ['Gianni De Paoli','Dirigjent · CDA Talmassons','Dirigente · CDA Talmassons','Sports executive · CDA Talmassons'],
+    ['Pinte e Spalti','Premi speciâl','Premio speciale','Special award']]},
   {n:1, d:'2024-02-01', v:[
-    ['Davide Micalich','UEB Cividât','UEB Cividale','UEB Cividât'],
-    ['Canoa San Giorgio','Societât sportive','Società sportiva','Sports club']]}
+    ['Jonathan Milan','Acuile assolude · ciclisim','Aquila assoluta · ciclismo','Eagle of the year · cycling'],
+    ['Asya Tavano','Zovine acuile · judo','Giovane aquila · judo','Young eagle · judo'],
+    ['Katia Aere','Atlete paralimpiche · handbike','Atleta paralimpica · handbike','Paralympic athlete · handbike'],
+    ['Bruno Pizzul','Premi ae cariere','Premio alla carriera','Career award'],
+    ['Canoa San Giorgio','Societât sportive · canoe','Società sportiva · canoa','Sports club · canoeing'],
+    ['Renato Damiani','Gjornalist sportîf','Giornalista sportivo','Sports journalist'],
+    ['Davide Micalich','Dirigjent · UEB Cividât','Dirigente · UEB Cividale','Sports executive · UEB Cividât']]}
 ];
