@@ -34,7 +34,13 @@ const ROSE = {
     [15,'Mattia','Solari','foto/zuiadors/solari-mattia.webp'],[16,'Mattia','Durat','foto/zuiadors/durat-mattia.webp',1],[17,'Omar','Clarini D’Angelo','foto/zuiadors/clarini-dangelo-omar.webp'],[18,'Mattia','Specogna','foto/zuiadors/specogna-mattia.webp'],
     [19,'Nicola','Tonizzo','foto/zuiadors/tonizzo-nicola.webp'],[20,'Enrico','Ruffo','foto/zuiadors/ruffo-enrico.webp']
   ],
-  f: []
+  /* feminine: par rûl, [non, cognon] */
+  f: [
+    [['Portieris', 'Portieri', 'Goalkeepers'], [['Valentina','Dorbolò'],['Serena','Ferroli'],['Naike','Turchet']]],
+    [['Difensoris', 'Difensori', 'Defenders'], [['Martina','Comello'],['Elisa','Donda'],['Chiara','Durigon'],['Nicole','Fava'],['Elisa','Gori'],['Giada','Molaro'],['Francesca','Moroso'],['Debora','Piovesan'],['Ambra','Pochero'],['Eleonora','Pozzecco'],['Chiara','Valenti']]],
+    [['Centricjampistis', 'Centrocampiste', 'Midfielders'], [['Sara','Bottaccin'],['Victoria','Codarin'],['Elisabetta','Desiati'],['Nice','Matiz'],['Maria Grazia','Narduzzi'],['Emily','Pian'],['Emma','Sialino'],['Serena','Sperandio'],['Alessia','Tuttino']]],
+    [['Atacantis', 'Attaccanti', 'Forwards'], [['Alice','Biancuzzi'],['Elena','Govetto'],['Alice','Guizzo'],['Gaia','Lorenzini'],['Matilda','Loschi'],['Gaia','Milan'],['Ingrid','Traverso'],['Sara','Veritti'],['Michela','Zanetti'],['Maria','Zuliani']]]
+  ]
 };
 
 const STAFF = [
@@ -55,11 +61,14 @@ const EUROPEADA = [
   {f:['Finâl · Flensburg, 6 di Lui','Finale · Flensburg, 6 luglio','Final · Flensburg, 6 July'], b:['Ocitanie','Occitania','Occitania'], r:[2,0], m:'Tonizzo, Costa'}
 ];
 
-/* Amichevoli, dalla piu' recente. Risultato mancante: null */
+/* Amichevoli, dalla piu' recente. Risultato o data mancante: null */
 const PARTIDIS = [
   {d:'2026-06-13', g:'m', a:'Friûl', b:'Südtirol', r:null, l:['Glemone','Gemona','Glemone']},
-  {d:'2026-06-13', g:'f', a:'Friûl', b:'Südtirol', r:null, l:['Glemone','Gemona','Glemone']},
-  {d:'2026-05-31', g:'m', a:'Friûl', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan']}
+  {d:'2026-06-13', g:'f', a:'Friûl', b:'Südtirol', r:[0,3], l:['Glemone','Gemona','Glemone']},
+  {d:'2026-05-31', g:'m', a:'Friûl', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan']},
+  {d:null, g:'f', a:'Friûl', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
+  {d:null, g:'f', a:'Friûl', b:'Ladines', r:[8,0], l:['Gurize','Gorizia','Gurize']},
+  {d:null, g:'f', a:'Friûl', b:'Triestina', r:[0,2], l:['Martignà','Martignacco','Martignà']}
 ];
 
 const FOTOS = {
