@@ -54,7 +54,8 @@ const STAFF = [
 const STAFF_F = [
   [['Mister','Mister','Head coach'],'Marco Rossi'],
   [['Vice alenadôr','Vice allenatore','Assistant coach'],'Alessandro Campi'],
-  [['Dirigjent','Dirigente','Team manager'],'Domenico Desiati']
+  [['Dirigjents','Dirigenti','Team managers'],'Domenico Desiati, Gabriele Violino'],
+  [['President','Presidente','President'],'Daniele Puntel']
 ];
 
 /* Europeada 2024, in ordine di gioco: f = fase, b = avversario, n = chi sono, m = marcatori */
