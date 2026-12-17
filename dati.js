@@ -111,11 +111,13 @@ const FOTOS = {
     ['foto/selezion-identitat.jpg','Identitât, autonomie, dirits. Foto: FotoMatch','Identità, autonomia, diritti. Foto: FotoMatch','Identity, autonomy, rights. Photo: FotoMatch'],
     ['foto/scuele-furlane.jpg','Scuele furlane, un nestri dirit','Scuola friulana, un nostro diritto','Friulian schooling, our right']
   ],
-  /* FURL-RUN: [file, 1 se la foto e' larga]. Ogni riga riempie 4 posti: larga = 2, alta = 1 */
+  /* FURL-RUN: [file, 1 se la foto e' larga]. Ogni riga riempie 4 posti: larga = 2, alta = 1.
+     L'ultimo posto e' il riquadro giallo con la data, aggiunto dalla pagina */
   furlrun: [
     ['foto/fr-1.jpg'],['foto/fr-8.jpg',1],['foto/fr-6.jpg'],
     ['foto/fr-7.jpg',1],['foto/fr-3.jpg'],['foto/corse-4.jpg'],
-    ['foto/corse-1.jpg'],['foto/corse-2.jpg'],['foto/corse-3.jpg'],['foto/fr-11.jpg']
+    ['foto/corse-1.jpg'],['foto/fr-14.jpg',1],['foto/fr-12.jpg'],
+    ['foto/fr-13.jpg'],['foto/corse-2.jpg'],['foto/corse-3.jpg']
   ]
 };
 
