@@ -55,7 +55,8 @@ const STAFF = [
   [['Vice alenadôr','Vice allenatore','Assistant coach'],'Devid Trangoni'],
   [['Preparadôr dai portîrs','Preparatore dei portieri','Goalkeeping coach'],'Franco Toso'],
   [['Fisioterapist','Fisioterapista','Physiotherapist'],'Alessandro Galasso'],
-  [['Dirigjents','Dirigenti','Team managers'],'Gabriele Violino, Rizzardo Piani, Simone Specogna'],
+  [['Dirigjents','Dirigenti','Team managers'],'Rizzardo Piani, Simone Specogna'],
+  [['Coordenadôr gjenerâl','Coordinatore generale','General coordinator'],'Gabriele Violino'],
   [['President','Presidente','President'],'Daniele Puntel']
 ];
 
@@ -63,7 +64,8 @@ const STAFF_F = [
   [['Mister','Mister','Head coach'],'Marco Rossi'],
   [['Vice alenadôr','Vice allenatore','Assistant coach'],'Alessandro Campi'],
   [['Preparadôr des portieris','Preparatore delle portiere','Goalkeeping coach'],'Franco Toso'],
-  [['Dirigjents','Dirigenti','Team managers'],'Domenico Desiati, Gabriele Violino'],
+  [['Dirigjent','Dirigente','Team manager'],'Domenico Desiati'],
+  [['Coordenadôr gjenerâl','Coordinatore generale','General coordinator'],'Gabriele Violino'],
   [['President','Presidente','President'],'Daniele Puntel']
 ];
 
