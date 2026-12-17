@@ -67,26 +67,36 @@ const STAFF_F = [
   [['President','Presidente','President'],'Daniele Puntel']
 ];
 
+/* Stemis des nazionâls: s:'non' tes partidis */
+const STEMIS = {
+  ocitanie:'foto/stemis/ocitanie.webp',
+  groenlande:'foto/stemis/groenlande.webp',
+  oberschlesien:'foto/stemis/oberschlesien.webp',
+  sudtirol:'foto/stemis/sudtirol.webp',
+  zile:'foto/stemis/zile.webp',
+  ladins:'foto/stemis/ladins.webp'
+};
+
 /* Europeada 2024, in ordine di gioco: f = fase, b = avversario, n = chi sono, m = marcatori */
 const EUROPEADA = [
-  {f:['Gjirons','Gironi','Group stage'], b:'Zile', n:['Slovens in Italie','Sloveni in Italia','Slovenes in Italy'], r:[4,2], m:'Tonizzo, Osso Armellino, Costa, Ruffo (r.)'},
+  {f:['Gjirons','Gironi','Group stage'], s:'zile', b:'Zile', n:['Slovens in Italie','Sloveni in Italia','Slovenes in Italy'], r:[4,2], m:'Tonizzo, Osso Armellino, Costa, Ruffo (r.)'},
   {f:['Gjirons','Gironi','Group stage'], b:['Ongjarês di Rumanie','Ungheresi di Romania','Hungarians of Romania'], r:[4,1], m:'Ruffo, Costa, Specogna, Costa'},
   {f:['Gjirons','Gironi','Group stage'], b:['Todescs di Ongjarie','Tedeschi d’Ungheria','Germans of Hungary'], r:[8,3], m:'Costa, S. Lizzi, Costa, Costa, Tosolini, Costa, Solari, Campana'},
-  {f:['Cuarts di finâl','Quarti di finale','Quarter-final'], b:'Oberschlesien', n:['Todescs di Polonie','Tedeschi di Polonia','Germans of Poland'], r:[2,1], m:'Clarini, Nagostinis'},
+  {f:['Cuarts di finâl','Quarti di finale','Quarter-final'], s:'oberschlesien', b:'Oberschlesien', n:['Todescs di Polonie','Tedeschi di Polonia','Germans of Poland'], r:[2,1], m:'Clarini, Nagostinis'},
   {f:['Semifinâl','Semifinale','Semi-final'], b:'Sydslesvig', n:['Danês di Gjermanie','Danesi di Germania','Danes of Germany'], r:[3,0], m:'Lascala, Campana, Ruffo'},
-  {f:['Finâl · Flensburg, 6 di Lui','Finale · Flensburg, 6 luglio','Final · Flensburg, 6 July'], b:['Ocitanie','Occitania','Occitania'], r:[2,0], m:'Tonizzo, Costa'}
+  {f:['Finâl · Flensburg, 6 di Lui','Finale · Flensburg, 6 luglio','Final · Flensburg, 6 July'], s:'ocitanie', b:['Ocitanie','Occitania','Occitania'], r:[2,0], m:'Tonizzo, Costa'}
 ];
 
 /* Amichevoli, dalla piu' recente. g = m/f, m = marcatori. Con r:null la partita resta nascosta */
 const PARTIDIS = [
-  {d:'2026-06-13', g:'m', b:'Südtirol', r:[1,2], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium'], m:'Corradin'},
-  {d:'2026-05-31', g:'m', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan','Manzano','Manzan'], m:['Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, own goal, Cucchiaro']},
-  {d:'2025-06-21', g:'m', b:['Ocitanie','Occitania','Occitania'], r:[4,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje'], m:'Del Fabbro, Cucchiaro, Comisso, Trevisan'},
-  {d:'2025-06-14', g:'m', b:'Nova Gorica', r:[1,1], l:['Gurize','Gorizia','Gurize'], m:'Comisso'},
+  {d:'2026-06-13', g:'m', s:'sudtirol', b:'Südtirol', r:[1,2], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium'], m:'Corradin'},
+  {d:'2026-05-31', g:'m', s:'groenlande', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan, stadi Giuseppe Morigi','Manzano, stadio Giuseppe Morigi','Manzan, Giuseppe Morigi stadium'], m:['Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, own goal, Cucchiaro']},
+  {d:'2025-06-21', g:'m', s:'ocitanie', b:['Ocitanie','Occitania','Occitania'], r:[4,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje'], m:'Del Fabbro, Cucchiaro, Comisso, Trevisan'},
+  {d:'2025-06-14', g:'m', b:'Nova Gorica', r:[1,1], l:['Gurize, stadi Enzo Bearzot','Gorizia, stadio Enzo Bearzot','Gurize, Enzo Bearzot stadium'], m:'Comisso'},
   {d:'2025-06-08', g:'m', b:['Serps di Cravuazie','Serbi di Croazia','Serbs of Croatia'], r:[4,1], l:['Flaiban, stadi Remigio Picco','Flaibano, stadio Remigio Picco','Flaiban, Remigio Picco stadium'], m:'Cucchiaro, Nagostinis, Del Fabbro, Del Piero'},
-  {d:'2026-06-13', g:'f', b:'Südtirol', r:[0,3], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium']},
-  {d:'2025-06-21', g:'f', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
-  {d:'2025-06-14', g:'f', b:['Ladinis','Ladine','Ladins'], r:[9,0], l:['Gurize','Gorizia','Gurize']},
+  {d:'2026-06-13', g:'f', s:'sudtirol', b:'Südtirol', r:[0,3], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium']},
+  {d:'2025-06-21', g:'f', s:'ocitanie', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
+  {d:'2025-06-14', g:'f', s:'ladins', b:['Ladinis','Ladine','Ladins'], r:[9,0], l:['Gurize, stadi Enzo Bearzot','Gorizia, stadio Enzo Bearzot','Gurize, Enzo Bearzot stadium']},
   {d:'2025-06-05', g:'f', b:'Triestina', r:[0,2], l:['Martignà, cjase de Selezion dal Friûl','Martignacco, casa della Selezione friulana','Martignà, home of the Friûl team']}
 ];
 
