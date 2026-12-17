@@ -21,7 +21,7 @@ const APONTAMENTS = [
    b:['Viôt il premi','Vai al premio','About the awards']},
   {d:'2027-04-11', p:'furl-run',
    t:['dîs ae FURL-RUN','giorni alla FURL-RUN','days to FURL-RUN'],
-   s:['Domenie ai 11 di Avrîl 2027, di Glemone a Aquilee','Domenica 11 aprile 2027, da Gemona ad Aquileia','Sunday 11 April 2027, from Glemone to Aquilee'],
+   s:['Domenie ai 11 di Avrîl 2027, di Glemone a Aquilee, pai 950 agns de Patrie dal Friûl','Domenica 11 aprile 2027, da Gemona ad Aquileia, per i 950 anni della Patria del Friuli','Sunday 11 April 2027, from Glemone to Aquilee, for the 950 years of the Patrie dal Friûl'],
    b:['Cor cun nô','Corri con noi','Run with us']}
 ];
 
@@ -111,11 +111,11 @@ const FOTOS = {
     ['foto/selezion-identitat.jpg','Identitât, autonomie, dirits. Foto: FotoMatch','Identità, autonomia, diritti. Foto: FotoMatch','Identity, autonomy, rights. Photo: FotoMatch'],
     ['foto/scuele-furlane.jpg','Scuele furlane, un nestri dirit','Scuola friulana, un nostro diritto','Friulian schooling, our right']
   ],
+  /* FURL-RUN: [file, 1 se la foto e' larga]. Ogni riga riempie 4 posti: larga = 2, alta = 1 */
   furlrun: [
-    ['foto/corse-4.jpg','La tedofore cul testimoni','La tedofora con il testimone','A runner with the baton'],
-    ['foto/corse-1.jpg','Di corse, adun','Di corsa, insieme','Running together'],
-    ['foto/corse-3.jpg','Il testimoni al passe di man in man','Il testimone passa di mano in mano','The baton goes from hand to hand'],
-    ['foto/corse-2.jpg','Su lis stradis dal Friûl','Sulle strade del Friuli','On the roads of Friûl']
+    ['foto/fr-1.jpg'],['foto/fr-8.jpg',1],['foto/fr-6.jpg'],
+    ['foto/fr-7.jpg',1],['foto/fr-3.jpg'],['foto/corse-4.jpg'],
+    ['foto/corse-1.jpg'],['foto/corse-2.jpg'],['foto/corse-3.jpg'],['foto/fr-11.jpg']
   ]
 };
 
