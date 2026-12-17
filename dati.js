@@ -147,3 +147,20 @@ const PREMIS = [
     ['Renato Damiani','Gjornalist sportîf','Giornalista sportivo','Sports journalist'],
     ['Davide Micalich','Dirigjent · UEB Cividât','Dirigente · UEB Cividale','Sports executive · UEB Cividât']]}
 ];
+
+/* Cope Friûl 2026: [steme, scuadre par furlan, non uficiâl, Comun fur, Comun it] */
+const COPE = [
+  ["foto/cope-stemis/blessan.webp", "Blessan", "Blessanese", "Basilian", "Basiliano"],
+  ["foto/cope-stemis/cicunins.webp", "Cicunins", "CAR Ciconicco", "Feagne", "Fagagna"],
+  ["foto/cope-stemis/coloret.webp", "Colorêt di Montalban", "Colloredo M.A.", "Colorêt di Montalban", "Colloredo di Monte Albano"],
+  ["foto/cope-stemis/fare.webp", "Fare", "Farra Calcio", "Fare", "Farra d'Isonzo"],
+  ["foto/cope-stemis/flumignan.webp", "Flumignan", "Flumignano", "Talmassons", "Talmassons"],
+  ["foto/cope-stemis/listize.webp", "Listize", "Comunale Lestizza", "Listize", "Lestizza"],
+  ["foto/cope-stemis/majan.webp", "Maian", "Majanese", "Maian", "Majano"],
+  ["foto/cope-stemis/mania.webp", "Manià", "Maniago", "Manià", "Maniago"],
+  ["foto/cope-stemis/muimans.webp", "Muimans", "Moimacco", "Muimans", "Moimacco"],
+  ["foto/cope-stemis/pagna.webp", "Pagnà", "Palmarket Pagnacco", "Pagnà", "Pagnacco"],
+  ["foto/cope-stemis/pucui.webp", "Puçui", "Pozzuolo del Friuli", "Puçui", "Pozzuolo del Friuli"],
+  ["foto/cope-stemis/santemarie.webp", "Sante Marie", "Santamaria", "Sante Marie la Lungje", "Santa Maria la Longa"],
+  ["foto/cope-stemis/vivar.webp", "Vivâr", "Vivarina", "Vivâr", "Vivaro"]
+];
