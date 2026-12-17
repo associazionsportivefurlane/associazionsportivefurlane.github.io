@@ -74,7 +74,8 @@ const STEMIS = {
   oberschlesien:'foto/stemis/oberschlesien.webp',
   sudtirol:'foto/stemis/sudtirol.webp',
   zile:'foto/stemis/zile.webp',
-  ladins:'foto/stemis/ladins.webp'
+  ladins:'foto/stemis/ladins.webp',
+  triestina:'foto/stemis/triestina.webp'
 };
 
 /* Europeada 2024, in ordine di gioco: f = fase, b = avversario, n = chi sono, m = marcatori */
@@ -92,12 +93,12 @@ const PARTIDIS = [
   {d:'2026-06-13', g:'m', s:'sudtirol', b:'Südtirol', r:[1,2], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium'], m:'Corradin'},
   {d:'2026-05-31', g:'m', s:'groenlande', b:['Groenlande','Groenlandia','Greenland'], r:[5,0], l:['Manzan, stadi Giuseppe Morigi','Manzano, stadio Giuseppe Morigi','Manzan, Giuseppe Morigi stadium'], m:['Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, autogol, Cucchiaro','Lizzi, Del Fabbro, Costa, own goal, Cucchiaro']},
   {d:'2025-06-21', g:'m', s:'ocitanie', b:['Ocitanie','Occitania','Occitania'], r:[4,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje'], m:'Del Fabbro, Cucchiaro, Comisso, Trevisan'},
-  {d:'2025-06-14', g:'m', b:'Nova Gorica', r:[1,1], l:['Gurize, stadi Enzo Bearzot','Gorizia, stadio Enzo Bearzot','Gurize, Enzo Bearzot stadium'], m:'Comisso'},
+  {d:'2025-06-14', g:'m', b:'Nova Gorica', r:[1,1], l:['Gurize, Sant’Andrea','Gorizia, Sant’Andrea','Gurize, Sant’Andrea'], m:'Comisso'},
   {d:'2025-06-08', g:'m', b:['Serps di Cravuazie','Serbi di Croazia','Serbs of Croatia'], r:[4,1], l:['Flaiban, stadi Remigio Picco','Flaibano, stadio Remigio Picco','Flaiban, Remigio Picco stadium'], m:'Cucchiaro, Nagostinis, Del Fabbro, Del Piero'},
   {d:'2026-06-13', g:'f', s:'sudtirol', b:'Südtirol', r:[0,3], l:['Glemone, stadi Simonetti','Gemona, stadio Simonetti','Glemone, Simonetti stadium']},
   {d:'2025-06-21', g:'f', s:'ocitanie', b:['Ocitanie','Occitania','Occitania'], r:[2,0], l:['Sante Marie la Lungje','Santa Maria la Longa','Sante Marie la Lungje']},
   {d:'2025-06-14', g:'f', s:'ladins', b:['Ladinis','Ladine','Ladins'], r:[9,0], l:['Gurize, stadi Enzo Bearzot','Gorizia, stadio Enzo Bearzot','Gurize, Enzo Bearzot stadium']},
-  {d:'2025-06-05', g:'f', b:'Triestina', r:[0,2], l:['Martignà, cjase de Selezion dal Friûl','Martignacco, casa della Selezione friulana','Martignà, home of the Friûl team']}
+  {d:'2025-06-05', g:'f', s:'triestina', b:'Triestina', r:[0,2], l:['Martignà, cjase de Selezion dal Friûl','Martignacco, casa della Selezione friulana','Martignà, home of the Friûl team']}
 ];
 
 const FOTOS = {
