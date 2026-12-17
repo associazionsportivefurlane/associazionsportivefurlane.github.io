@@ -116,7 +116,7 @@ const FOTOS = {
   furlrun: [
     ['foto/fr-1.jpg'],['foto/fr-8.jpg',1],['foto/fr-6.jpg'],
     ['foto/fr-7.jpg',1],['foto/fr-3.jpg'],['foto/corse-4.jpg'],
-    ['foto/corse-1.jpg'],['foto/fr-14.jpg',1],['foto/fr-12.jpg'],
+    ['foto/fr-2.jpg'],['foto/fr-14.jpg',1],['foto/fr-12.jpg'],
     ['foto/fr-13.jpg'],['foto/corse-2.jpg'],['foto/corse-3.jpg']
   ]
 };
