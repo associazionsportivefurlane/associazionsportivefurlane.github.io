@@ -172,3 +172,22 @@ const COPE = [
   ["foto/cope-stemis/santemarie.webp", "Sante Marie", "Santamaria", "Sante Marie la Lungje", "Santa Maria la Longa"],
   ["foto/cope-stemis/vivar.webp", "Vivâr", "Vivarina", "Vivâr", "Vivaro"]
 ];
+
+/* tabelon de Cope Friûl 2026.  [turni, puest, 'date', [scuadre, gôi], [scuadre, gôi], cui che al passe (0/1), note ('r' rigôrs, 's' suplementârs), link]
+   lis scuadris a son i nons dai files in foto/cope-stemis/ */
+const TC = 'https://www.tuttocampo.it/', TG = TC + '2025-26/FriuliVeneziaGiulia/TerzaCategoria/GironeCopeFriul2026/Giornata';
+const QF = 'https://www.calciofvg.live/cope-friul-trofeo-credifriuli-2026-ecco-le-final-four/';
+const TABELON = [
+  ['p','a1','2026-05-15',['vivar',6],['majan',0],0,'',TG+1],
+  ['p','a2','2026-05-18',['flumignan',0],['pagna',3],1,'',TG+1],
+  ['p','b1','2026-05-15',['fare',2],['listize',6],1,'',TG+1],
+  ['p','b2','2026-05-15',['muimans',3],['blessan',1],0,'s',TG+1],
+  ['p','b3','2026-05-15',['cicunins',2],['pucui',2],1,'r',TC+'FriuliVeneziaGiulia/TerzaCategoria/GironeCopeFriul2026/Partita/1.5'],
+  ['c','a1','2026-05-22',['mania',6],['vivar',6],0,'r',QF],
+  ['c','a2','2026-05-22',['pagna',0],['santemarie',2],1,'',QF],
+  ['c','b1','2026-05-22',['listize',1],['muimans',0],0,'',QF],
+  ['c','b2','2026-05-23',['pucui',1],['coloret',2],1,'',QF],
+  ['s','a1','2026-05-29',['santemarie',0],['mania',1],1,'',TG+3],
+  ['s','b1','2026-05-29',['coloret',2],['listize',0],0,'',TG+3],
+  ['f','f','2026-06-02',['mania',1],['coloret',3],1,'s','https://www.friuligol.it/articolo/la-finale-comelli-da-favola-il-colloredo-alza-la-prima-cope-dal-friul']
+];
