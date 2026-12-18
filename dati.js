@@ -50,16 +50,6 @@ const ROSE = {
   ]
 };
 
-/* figurinis de dirigjence campione de Europeada 2024: [rûl, 'Non', 'Cognon', foto] */
-const DIRIGJENCE = [
-  [['Mister','Mister','Head coach'],'Mauro','Lizzi','foto/zuiadors/lizzi-mauro.webp'],
-  [['Vice alenadôr','Vice allenatore','Assistant coach'],'Devid','Trangoni','foto/zuiadors/trangoni-devid.webp'],
-  [['Fisioterapist','Fisioterapista','Physiotherapist'],'Alessandro','Galasso','foto/zuiadors/galasso-alessandro.webp'],
-  [['Dirigjent','Dirigente','Team manager'],'Rizzardo','Piani','foto/zuiadors/piani-rizzardo.webp'],
-  [['Dirigjent','Dirigente','Team manager'],'Simone','Specogna','foto/zuiadors/specogna-simone.webp'],
-  [['Coordenadôr gjenerâl','Coordinatore generale','General coordinator'],'Gabriele','Violino','foto/zuiadors/violino-gabriele.webp'],
-  [['President','Presidente','President'],'Daniele','Puntel','foto/zuiadors/puntel-daniele.webp']
-];
 const STAFF = [
   [['Mister','Mister','Head coach'],'Mauro Lizzi'],
   [['Vice alenadôr','Vice allenatore','Assistant coach'],'Devid Trangoni'],
